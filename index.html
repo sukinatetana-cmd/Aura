@@ -3,9 +3,478 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aura Premium Cleaning</title>
+    <title>Aura Premium Cleaning — Сімейні стандарти еко-чистоти</title>
+    <style>
+        :root { 
+            --bg: #FAF8F5; 
+            --card-bg: #FFFFFF;
+            --txt: #2D2B2A; 
+            --txt-muted: #615E5C;
+            --bordo: #4A0E2E; 
+            --bordo-hover: #5C133B;
+            --gold: #C5A880;
+            --gold-dark: #A3845B;
+            --border: #EDE8E4;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; 
+            background: var(--bg); 
+            color: var(--txt); 
+            line-height: 1.7; 
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        /* Header & Navigation */
+        header { 
+            background: rgba(255, 255, 255, 0.97); 
+            position: sticky; 
+            top: 0; 
+            z-index: 100; 
+            border-bottom: 1px solid var(--border);
+            backdrop-filter: blur(10px);
+        }
+        .nav { 
+            max-width: 1200px; 
+            margin: 0 auto; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            padding: 15px 20px; 
+        }
+        .logo { 
+            display: flex; 
+            align-items: center; 
+            gap: 14px; 
+            text-decoration: none; 
+            font-size: 26px; 
+            font-weight: 700; 
+            color: var(--bordo); 
+            letter-spacing: 0.12em;
+            text-transform: uppercase; 
+        }
+        .logo-svg {
+            width: 48px;
+            height: 48px;
+            fill: var(--bordo);
+        }
+        .menu { display: flex; list-style: none; gap: 30px; }
+        .menu a { 
+            text-decoration: none; 
+            color: var(--txt-muted); 
+            font-weight: 500; 
+            font-size: 15px;
+            transition: color 0.3s; 
+            padding-bottom: 4px;
+        }
+        .menu a:hover { color: var(--bordo); }
+        .nav-btn {
+            background: var(--bordo);
+            color: #fff;
+            padding: 10px 22px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.3s;
+        }
+        .nav-btn:hover { background: var(--bordo-hover); }
+
+        /* Hero Section */
+        .hero { 
+            max-width: 1200px; 
+            margin: 40px auto; 
+            padding: 90px 40px; 
+            text-align: center; 
+            background: #fff; 
+            border-radius: 8px; 
+            border: 1px solid var(--border);
+        }
+        .hero-tag {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--gold-dark);
+            font-weight: 600;
+            margin-bottom: 20px;
+            display: block;
+        }
+        .hero h1 { 
+            font-size: 40px; 
+            font-weight: 700; 
+            color: var(--bordo); 
+            line-height: 1.3;
+            max-width: 850px;
+            margin: 0 auto 25px;
+        }
+        .hero p { 
+            color: var(--txt-muted); 
+            font-size: 18px; 
+            max-width: 700px; 
+            margin: 0 auto 35px; 
+        }
+        .btn { 
+            display: inline-block; 
+            background: var(--bordo); 
+            color: #fff; 
+            padding: 14px 35px; 
+            text-decoration: none; 
+            border-radius: 4px; 
+            font-weight: 600; 
+            transition: background 0.3s; 
+        }
+        .btn:hover { background: var(--bordo-hover); }
+
+        /* Banner з сіточкою */
+        .premium-banner {
+            max-width: 1200px;
+            margin: 60px auto;
+            height: 450px;
+            position: relative;
+            background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        .mesh-overlay {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(74, 14, 46, 0.65);
+            background-image: linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+            background-size: 4px 4px;
+            display: flex;
+            align-items: flex-end;
+            padding: 40px;
+        }
+        .banner-text-box {
+            background: rgba(74, 14, 46, 0.75);
+            padding: 25px 35px;
+            border-radius: 6px;
+            border-left: 4px solid var(--gold);
+            max-width: 750px;
+            backdrop-filter: blur(5px);
+        }
+        .banner-text-box p {
+            color: #FFF;
+            font-size: 16px;
+            line-height: 1.6;
+            font-weight: 300;
+        }
+
+        /* Section Layouts */
+        .sec { 
+            max-width: 1200px; 
+            margin: 90px auto; 
+            padding: 0 20px; 
+            scroll-margin-top: 130px; 
+        }
+        .sec-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .sec-header h2 {
+            font-size: 32px;
+            color: var(--bordo);
+            font-weight: 700;
+        }
+        .sec-header p {
+            color: var(--gold-dark);
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-top: 6px;
+        }
+
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+        .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+
+        /* Philosophy Section */
+        .about-text h3 { font-size: 26px; color: var(--bordo); margin-bottom: 20px; }
+        .about-text p { color: var(--txt-muted); margin-bottom: 20px; font-size: 16px; }
+        .values-list { list-style: none; margin-top: 25px; }
+        .values-list li { 
+            position: relative; 
+            padding-left: 30px; 
+            margin-bottom: 15px; 
+            color: var(--txt);
+            font-weight: 500;
+        }
+        .values-list li::before { 
+            content: "—"; 
+            position: absolute; 
+            left: 0; 
+            color: var(--gold-dark); 
+            font-weight: bold; 
+        }
+
+        /* Technology Cards */
+        .eco-card { 
+            background: #fff; 
+            padding: 35px; 
+            border: 1px solid var(--border);
+            border-radius: 6px; 
+            transition: transform 0.3s;
+        }
+        .eco-card:hover { transform: translateY(-4px); }
+        .eco-card h4 { font-size: 19px; color: var(--bordo); margin-bottom: 15px; }
+        .eco-card p { color: var(--txt-muted); font-size: 15px; }
+
+        /* Table & Offers */
+        .table-container { 
+            background: #fff; 
+            border: 1px solid var(--border); 
+            border-radius: 6px; 
+            overflow: hidden; 
+            margin-bottom: 40px;
+        }
+        table { width: 100%; border-collapse: collapse; text-align: left; }
+        th, td { padding: 20px 25px; border-bottom: 1px solid var(--border); }
+        th { background: #222; color: #fff; font-weight: 500; font-size: 14px; text-transform: uppercase; letter-spacing: 0.05em; }
+        tr:last-child td { border-bottom: none; }
+        .price-new { color: var(--bordo); font-weight: 700; }
+
+        /* Loyalty and Holiday Blocks */
+        .offers-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .offer-card {
+            background: #FFF;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 30px;
+            border-left: 4px solid var(--gold);
+        }
+        .offer-card.holiday {
+            border-left-color: var(--bordo);
+            background: #FDF4F7;
+        }
+        .offer-card h4 {
+            font-size: 20px;
+            color: var(--bordo);
+            margin-bottom: 10px;
+        }
+        .offer-card p {
+            color: var(--txt-muted);
+            font-size: 15px;
+        }
+        .badge {
+            display: inline-block;
+            background: var(--gold-dark);
+            color: #FFF;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+        .offer-card.holiday .badge {
+            background: var(--bordo);
+        }
+
+        /* Booking Form */
+        .contact-wrapper {
+            background: #fff; 
+            border: 1px solid var(--border);
+            padding: 50px; 
+            border-radius: 8px; 
+            max-width: 650px; 
+            margin: 0 auto; 
+        }
+        .group { margin-bottom: 25px; }
+        .group label { display: block; margin-bottom: 10px; font-weight: 600; font-size: 14px; }
+        .group input, .group select { 
+            width: 100%; 
+            padding: 14px; 
+            border: 1px solid var(--border); 
+            background: var(--bg);
+            border-radius: 4px; 
+            font-size: 16px; 
+        }
+        .group input:focus, .group select:focus { outline: none; border-color: var(--gold-dark); }
+        .form-btn { width: 100%; border: none; cursor: pointer; padding: 16px; font-size: 16px; font-weight: 600; background: var(--bordo); color: #fff; border-radius: 4px; transition: background 0.3s; }
+        .form-btn:hover { background: var(--bordo-hover); }
+
+        /* Footer */
+        footer { 
+            background: #1A1A1A; 
+            color: #A0A0A0; 
+            text-align: center; 
+            padding: 60px 20px; 
+            margin-top: 120px; 
+            border-top: 4px solid var(--bordo);
+        }
+        footer .footer-logo {
+            font-size: 22px;
+            color: #fff;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            font-weight: 700;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        footer p { font-size: 15px; margin-bottom: 8px; }
+
+        @media (max-width: 992px) { 
+            .grid-2 { grid-template-columns: 1fr; gap: 40px; } 
+            .grid-3 { grid-template-columns: 1fr; gap: 25px; }
+            .offers-grid { grid-template-columns: 1fr; gap: 20px; }
+        }
+        @media (max-width: 768px) { .menu { display: none; } .hero h1 { font-size: 32px; } }
+    </style>
 </head>
 <body>
-    <!-- Повний дизайн та вміст вашого сайту -->
+
+    <header>
+        <div class="nav">
+            <a href="#" class="logo">
+                <svg class="logo-svg" viewBox="0 0 100 100">
+                    <path d="M75,15 C65,22 52,35 48,45 C44,41 42,35 40,32 C38,29 35,32 37,36 C39,40 43,48 45,52 C41,54 36,58 36,63 C36,66 38,67 41,65 C45,62 49,56 51,54 C54,58 58,66 57,75 C56,80 50,86 45,88 C55,87 63,82 66,74 C70,64 68,52 64,44 C69,38 77,25 80,18 C81,16 78,13 75,15 Z M48,54 C46,54 44,52 44,50 C44,48 46,46 48,46 C50,46 52,48 52,50 C52,52 50,54 48,54 Z" />
+                </svg>
+                Aura
+            </a>
+            <ul class="menu">
+                <li><a href="#philosophy">Філософія</a></li>
+                <li><a href="#technology">Німецькі технології</a></li>
+                <li><a href="#prices">Вартість та Знижки</a></li>
+                <li><a href="#booking">Заявка</a></li>
+            </ul>
+            <a href="tel:+380632805829" class="nav-btn">+380 63 280 58 29</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <span class="hero-tag">Культура бездоганного догляду</span>
+            <h1>Глубокий еко-клінінг, де особиста відповідальність є основою всього що ми робимо</h1>
+            <p>Професійне обслуговування та турбота про приватні будинки і резиденції в Кременчуці, Власівці та Горішніх Плавнях.</p>
+            <a href="#booking" class="btn">Забронювати день чистоти</a>
+        </section>
+
+        <section id="philosophy" class="sec grid-2">
+            <div class="about-text">
+                <h3>Сімейний досвід та змістовна якість</h3>
+                <p>В основі діяльності Aura лежить глибокий сімейний досвід, побудований на абсолютній повазі до людей, конфіденційності та особистій матеріальній відповідальності перед кожним клієнтом. Ми створюємо чистий простір без зайвого штучного пафосу — фокусуючись виключно на екологічності та ідеальному результаті.</p>
+                <p>Ми не просто прибираємо — ми дбаємо про збереження дорогих текстур, делікатних матеріалів вашого інтер'єру та, найголовніше, про здорове повітря у вашому домі. Наш колектив проходить регулярне професійне навчання.</p>
+            </div>
+            <div class="about-text">
+                <h3>Культура делікатної присутності</h3>
+                <p>Наші майстри чистоти працюють за суворими стандартами етики. Вони виконують завдання абсолютно непомітно, акуратно та дбайливо, не порушуючи звичний ритм життя вашої родини. Ми забезпечуємо стабільні робочі місця протягом усього року із чесною, гідною та справедливою оплатою праці.</p>
+            </div>
+        </section>
+
+        <!-- Велике фото з бордовою сіточкою та текстом -->
+        <section class="premium-banner">
+            <div class="mesh-overlay">
+                <div class="banner-text-box">
+                    <p>Турбота про делікатні поверхні та дорогі інтер'єрні матеріали вимагає виняткових технологій. Використання професійного обладнання з Німеччини та екологічних австрійських засобів Hagleitner дозволяє нам гарантувати повну безпеку та бездоганний результат.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="technology" class="sec">
+            <div class="sec-header">
+                <h2>Технічне та екологічне забезпечення</h2>
+                <p>Ефективність без компромісів для здоров'я</p>
+            </div>
+            <div class="grid-3">
+                <div class="eco-card">
+                    <h4>Німецька техніка</h4>
+                    <p>Ми використовуємо виключно професійне інноваційне обладнання, виготовлене в Німеччині. Це гарантує бездоганне видалення глибокого пилу, алергенів та безпеку для поверхонь.</p>
+                </div>
+                <div class="eco-card">
+                    <h4>Австрійська еко-хімія</h4>
+                    <p>Очищення проводиться з використанням преміальних концентратів Hagleitner (Австрія). Вони повністю гіпоалергенні, мають 0% хлору і безпечні для дітей та домашніх улюбленців.</p>
+                </div>
+                <div class="eco-card">
+                    <h4>Антистатичний захист</h4>
+                    <p>Спеціальні компоненти професійних еко-засобів створюють надійний мікрошар, який тривалий час відштовхує пил, зберігаючи чистоту в кілька разів довше.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="prices" class="sec">
+            <div class="sec-header">
+                <h2>Прозорий прайс-лист та спеціальні пропозиції</h2>
+                <p>Фіксована вартість послуг та гнучка система лояльності</p>
+            </div>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Об'єкт / Послуга</th>
+                            <th>Ціна</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><b>Будинки та заміські котеджі</b></td><td><span class="price-new">від 25 грн / м²</span></td></tr>
+                        <tr><td><b>Професійне миття вікон (за шибку)</b></td><td><span class="price-new">від 90 грн</span></td></tr>
+                        <tr><td><b>Підтримуюче регулярне прибирання</b></td><td><span class="price-new">від 700 грн</span></td></tr>
+                        <tr><td><b>1-кімнатна квартира</b> (Генеральне ЕКО)</td><td><span class="price-new">1200 грн</span></td></tr>
+                        <tr><td><b>2-кімнатна квартира</b> (Генеральне ЕКО)</td><td><span class="price-new">1800 грн</span></td></tr>
+                        <tr><td><b>3-кімнатна квартира</b> (Генеральне ЕКО)</td><td><span class="price-new">2400 грн</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <h4>Програма лояльності</h4>
+                    <p>Ми цінуємо довготривалі партнерські відносини та довіру, тому для наших постійних партнерів діє фіксований привілей.</p>
+                    <span class="badge">Постійним клієнтам знижка 10%</span>
+                </div>
+                <div class="offer-card holiday">
+                    <h4>Сезонна пропозиція</h4>
+                    <p>Час підготовки резиденцій до свят. Подаруйте своєму будинку бездоганну чистоту та свіжість на особливих умовах.</p>
+                    <span class="badge">Новорічні свята знижка 15%</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="booking" class="sec">
+            <div class="contact-wrapper">
+                <h3 style="text-align: center; margin-bottom: 25px; color: var(--bordo);">Залишити заявку</h3>
+                <form onsubmit="alert(&quot;Дякуємо! Наш менеджер зв'яжеться з вами.&quot;); return false;">
+                    <div class="group">
+                        <label>Ваше ім'я</label>
+                        <input type="text" required placeholder="Олександр">
+                    </div>
+                    <div class="group">
+                        <label>Номер телефону</label>
+                        <input type="tel" value="+380" required>
+                    </div>
+                    <div class="group">
+                        <label>Оберіть послугу</label>
+                        <select>
+                            <option>Прибирання будинку / котеджу</option>
+                            <option>Генеральне ЕКО-прибирання квартири</option>
+                            <option>Миття вікон</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn form-btn">Надіслати заявку</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-logo">
+            <svg style="width:30px; height:30px; fill:#fff;" viewBox="0 0 100 100">
+                <path d="M75,15 C65,22 52,35 48,45 C44,41 42,35 40,32 C38,29 35,32 37,36 C39,40 43,48 45,52 C41,54 36,58 36,63 C36,66 38,67 41,65 C45,62 49,56 51,54 C54,58 58,66 57,75 C56,80 50,86 45,88 C55,87 63,82 66,74 C70,64 68,52 64,44 C69,38 77,25 80,18 C81,16 78,13 75,15 Z M48,54 C46,54 44,52 44,50 C44,48 46,46 48,46 C50,46 52,48 52,50 C52,52 50,54 48,54 Z" />
+            </svg>
+            Aura Premium Cleaning
+        </div>
+        <p>Сімейні стандарти чистоти, засновані на довірі та екологічності</p>
+        <p style="font-size: 13px; margin-top: 15px;">+380 63 280 58 29 • Кременчук • Власівка • Горішні Плавні</p>
+    </footer>
+
 </body>
 </html>
