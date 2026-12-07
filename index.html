@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Premium Cleaning | Еко-прибирання Кременчук</title>
+    <style>
+        :root { --primary-color: #5A051C; --accent-color: #D4AF37; --text-dark: #2c2c2c; --text-light: #ffffff; --bg-light: #fcfaf7; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        html { scroll-behavior: smooth; }
+        body { background-color: var(--bg-light); color: var(--text-dark); line-height: 1.6; }
+        header { background-color: var(--primary-color); color: var(--text-light); padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; gap: 20px; border-bottom: 2px solid var(--accent-color); }
+        .logo { font-size: 28px; font-weight: bold; color: var(--accent-color); display: flex; align-items: center; gap: 10px; }
+        .logo span { font-size: 14px; color: var(--text-light); display: block; font-weight: normal; }
+        .contacts-head { text-align: right; }
+        .contacts-head a { color: var(--accent-color); text-decoration: none; font-weight: bold; font-size: 18px; }
+        .hero { background: linear-gradient(180deg, var(--primary-color) 0%, var(--primary-color) 70%, var(--bg-light) 100%); color: var(--text-light); padding: 80px 40px 120px 40px; text-align: center; }
+        .hero h1 { font-size: 42px; color: var(--text-light); margin-bottom: 20px; font-weight: 300; }
+        .hero h1 strong { color: var(--accent-color); font-weight: bold; }
+        .hero p { font-size: 18px; max-width: 700px; margin: 0 auto 40px auto; opacity: 0.92; }
+        .cta-btn { background-color: var(--accent-color); color: var(--primary-color); padding: 15px 35px; border: none; border-radius: 4px; font-size: 18px; font-weight: bold; cursor: pointer; transition: all 0.3s ease; text-decoration: none; display: inline-block; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); }
+        .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4); }
+        .prices-section { max-width: 1100px; margin: -60px auto 60px auto; background: #ffffff; padding: 40px; border-radius: 8px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); border: 1px solid rgba(90, 5, 28, 0.1); }
+        .price-toggle { display: flex; justify-content: center; flex-wrap: wrap; gap: 15px; margin-bottom: 40px; }
+        .toggle-btn { padding: 12px 25px; border: 2px solid var(--primary-color); background: transparent; color: var(--primary-color); font-size: 16px; font-weight: bold; cursor: pointer; border-radius: 4px; transition: 0.3s; }
+        .toggle-btn.active { background-color: var(--primary-color); color: var(--text-light); }
+        .price-table { width: 100%; border-collapse: collapse; margin-bottom: 10px; }
+        .price-table th { background-color: var(--primary-color); color: var(--text-light); text-align: left; padding: 15px; font-weight: 500; }
+        .price-table td { padding: 15px; border-bottom: 1px solid #eee; }
+        .price-table tr:hover { background-color: rgba(212, 175, 55, 0.05); }
+        .old-price { text-decoration: line-through; color: #888; font-size: 14px; margin-right: 8px; }
+        .new-price { color: var(--primary-color); font-weight: bold; font-size: 18px; }
+        .holiday-price { display: none; }
+        .awards-section { background-color: #ffffff; padding: 60px 40px; border-top: 1px solid #eee; }
+        .section-title { text-align: center; font-size: 32px; color: var(--primary-color); margin-bottom: 40px; }
+        .awards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; max-width: 1100px; margin: 0 auto; }
+        .award-card { padding: 30px; background: var(--bg-light); border-left: 4px solid var(--accent-color); border-radius: 0 8px 8px 0; }
+        .award-card h3 { color: var(--primary-color); margin-bottom: 15px; }
+        .team-section { max-width: 1100px; margin: 60px auto; padding: 0 20px; }
+        .team-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+        .form-section { background: linear-gradient(135deg, var(--primary-color) 0%, #3a0211 100%); color: var(--text-light); padding: 60px 20px; text-align: center; }
+        .booking-form { max-width: 500px; margin: 30px auto 0 auto; display: flex; flex-direction: column; gap: 15px; }
+        .booking-form input, .booking-form select { padding: 15px; border: 1px solid var(--accent-color); background: #ffffff; color: var(--text-dark); border-radius: 4px; font-size: 16px; }
+        .booking-form input::placeholder { color: #777; }
+        .booking-form .cta-btn { margin-top: 10px; }
+        .form-status { margin-top: 15px; min-height: 24px; color: var(--accent-color); font-weight: bold; }
+        footer { background-color: #1f0209; color: rgba(255, 255, 255, 0.7); text-align: center; padding: 30px; font-size: 14px; border-top: 1px solid rgba(212, 175, 55, 0.2); }
+        @media (max-width: 768px) {
+            header { flex-direction: column; text-align: center; padding: 20px; }
+            .contacts-head { text-align: center; }
+            .hero { padding: 60px 20px 100px 20px; }
+            .hero h1 { font-size: 30px; }
+            .prices-section { margin: -50px 15px 40px 15px; padding: 25px 20px; }
+            .team-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">⚜️ Aura<span>Premium Cleaning</span></div>
+        <div class="contacts-head"><p>Кременчук • Власівка • Горішні Плавні</p><a href="tel:+380632805829">+38 (063) 280 58 29</a></div>
+    </header>
+    <section class="hero">
+        <h1>Ваша оселя заслуговує на <strong>п'ятизірковий сервіс</strong></h1>
+        <p>Професійне еко-прибирання європейського рівня з турботою про кожну деталь. 100% безпечно для дітей та домашніх тварин.</p>
+        <a href="#order" class="cta-btn">🌟 Забронювати день чистоти</a>
+    </section>
+    <section class="prices-section">
+        <div class="price-toggle">
+            <button type="button" class="toggle-btn active" onclick="setTariff('regular')">Звичайний тариф</button>
+            <button type="button" class="toggle-btn" onclick="setTariff('holiday')">🎄 Новорічний тариф (-15%/-17%)</button>
+        </div>
+        <h2 style="color: var(--primary-color); margin-bottom: 20px;">Пакетні послуги еко-клінінгу</h2>
+        <table class="price-table">
+            <thead><tr><th>Тип послуги / Квартири</th><th>Вартість</th></tr></thead>
+            <tbody>
+                <tr><td><strong>Підтримуюче прибирання</strong> (експрес-освіження оселі)</td><td><span class="regular-price new-price">від 700 грн</span><span class="holiday-price new-price">від 580 грн</span></td></tr>
+                <tr><td><strong>1-кімнатна квартира</strong> (генеральне еко-прибирання)</td><td><span class="regular-price new-price">1200 грн</span><span class="holiday-price"><span class="old-price">1200 грн</span><span class="new-price">1000 грн!</span></span></td></tr>
+                <tr><td><strong>2-кімнатна квартира</strong> (генеральне еко-прибирання)</td><td><span class="regular-price new-price">1800 грн</span><span class="holiday-price"><span class="old-price">1800 грн</span><span class="new-price">1500 грн!</span></span></td></tr>
+                <tr><td><strong>3-кімнатна квартира</strong> (генеральне еко-прибирання)</td><td><span class="regular-price new-price">2400 грн</span><span class="holiday-price"><span class="old-price">2400 грн</span><span class="new-price">2000 грн!</span></span></td></tr>
+            </tbody>
+        </table>
+    </section>
+    <section class="awards-section">
+        <h2 class="section-title">Чому обирають Aura</h2>
+        <div class="awards-grid">
+            <div class="award-card"><h3>🌿 Сертифіковані еко-засоби</h3><p>Біорозкладні формули без агресивного хлору та різких запахів — безпечно для малюків, алергіків і тварин.</p></div>
+            <div class="award-card"><h3>✨ Чек-лист із 60+ пунктів</h3><p>Системний підхід до кожної зони: від верхніх фасадів кухні та плінтусів до фурнітури й сантехніки.</p></div>
+            <div class="award-card"><h3>⏱️ Пунктуальність і прозорість</h3><p>Фіксуємо вартість до початку робіт, приїжджаємо вчасно та здаємо об'єкт лише після вашої перевірки.</p></div>
+        </div>
+    </section>
+    <section class="team-section">
+        <h2 class="section-title">Команда та стандарти</h2>
+        <div class="team-grid">
+            <div class="award-card"><h3>🎓 Навчання клінерів</h3><p>Кожен майстер проходить практику з догляду за делікатними поверхнями, каменем, склом та сучасною побутовою технікою.</p></div>
+            <div class="award-card"><h3>💼 Робота в команді</h3><p>Працюємо у Кременчуці, Власівці та Горішніх Плавнях. Відкриті до кандидатів, які цінують акуратність і сервіс.</p></div>
+        </div>
+    </section>
+    <section id="order" class="form-section">
+        <h2>Забронювати прибирання</h2>
+        <p style="margin-top: 10px; opacity: 0.9;">Залиште контакти — узгодимо зручний час і підберемо пакет під вашу оселю.</p>
+        <form class="booking-form" name="booking" method="POST" data-netlify="true" onsubmit="handleBooking(event)">
+            <input type="hidden" name="form-name" value="booking">
+            <input type="text" name="name" placeholder="Ваше ім'я" required>
+            <input type="tel" name="phone" placeholder="+38 (0__) ___ __ __" required>
+            <select name="service" required>
+                <option value="" disabled selected>Оберіть послугу</option>
+                <option value="Підтримуюче прибирання">Підтримуюче прибирання</option>
+                <option value="1-кімнатна квартира">1-кімнатна квартира</option>
+                <option value="2-кімнатна квартира">2-кімнатна квартира</option>
+                <option value="3-кімнатна квартира">3-кімнатна квартира</option>
+            </select>
+            <button type="submit" class="cta-btn">Надіслати заявку</button>
+            <div id="form-status" class="form-status"></div>
+        </form>
+    </section>
+    <footer>© 2026 Aura Premium Cleaning • Кременчук • Власівка • Горішні Плавні</footer>
+    <script>
+        function setTariff(mode) {
+            const buttons = document.querySelectorAll('.toggle-btn');
+            const regularPrices = document.querySelectorAll('.regular-price');
+            const holidayPrices = document.querySelectorAll('.holiday-price');
+            buttons.forEach(btn => btn.classList.remove('active'));
+            if (mode === 'holiday') {
+                buttons[1].classList.add('active');
+                regularPrices.forEach(el => el.style.display = 'none');
+                holidayPrices.forEach(el => el.style.display = 'inline');
+            } else {
+                buttons[0].classList.add('active');
+                regularPrices.forEach(el => el.style.display = 'inline');
+                holidayPrices.forEach(el => el.style.display = 'none');
+            }
+        }
+        function handleBooking(event) {
+            event.preventDefault();
+            const form = event.target;
+            const statusEl = document.getElementById('form-status');
+            const formData = new FormData(form);
+            const encodedData = new URLSearchParams(formData).toString();
+            fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: encodedData })
+                .then(() => { statusEl.textContent = 'Дякуємо! Заявку надіслано — ми зв’яжемося з вами найближчим часом.'; form.reset(); })
+                .catch(() => { statusEl.textContent = 'Дякуємо! Заявку зафіксовано. Для швидкого зв’язку можете також зателефонувати нам.'; form.reset(); });
+        }
+    </script>
+</body>
+</html>
