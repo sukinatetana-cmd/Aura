@@ -93,6 +93,9 @@
     .contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(50px, 9vw, 125px); position: relative; z-index: 1; }
     .contact-copy p { max-width: 390px; color: rgb(255 255 255 / 65%); }
     .contact-copy h2 { max-width: 470px; }
+    .contact-phone { display: inline-flex; flex-direction: column; margin: 8px 0 22px; color: var(--white); font-family: var(--serif); font-size: 1.55rem; font-weight: 500; line-height: 1.25; text-decoration: none; }
+    .contact-phone span { margin-bottom: 4px; color: rgb(255 255 255 / 65%); font-family: var(--sans); font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .contact-phone:hover { color: var(--accent); }
     .contact-form { padding: 38px; background: #f7f5ef; color: var(--ink); }
     .form-row { margin-bottom: 21px; }
     .form-row label, .form-legend { display: block; margin-bottom: 8px; font-size: .86rem; font-weight: 700; }
@@ -142,6 +145,7 @@
       .form-options { grid-template-columns: 1fr; gap: 12px; }
       .footer-inner { min-height: 78px; }
       .footer p { font-size: .76rem; }
+      .contact-phone { font-size: 1.35rem; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -189,7 +193,7 @@
           <p>Я Щукіна Тетяна, веброзробниця. Поєдную технічну роботу з менеджерським підходом до проєкту.</p>
         </div>
         <div class="intro-copy">
-          <p class="lead">Для мене хороший сайт — це не лише гарний вигляд, а й чітка структура, зручність для відвідувачів та зрозумілий шлях до вашої пропозиції.</p>
+          <p class="lead">Для мене хороший сайт — це не лише гарний вигляд, а й чітка структура, зручність для відвідувачів та продуманий шлях до взаємодії з вашим бізнесом.</p>
           <p>На старті узгоджуємо завдання, формат і пріоритети. Далі рухаємося послідовно: плануємо сторінки, створюємо дизайн і розробляємо сайт, який коректно працює на різних пристроях.</p>
           <p>Ви розумієте, що відбувається на кожному етапі, і отримуєте результат, підготовлений до запуску.</p>
         </div>
@@ -234,8 +238,8 @@
         </div>
         <ol class="steps">
           <li><span class="step-number">01</span><div><strong>Знайомство та цілі</strong><p>Обговорюємо ваш запит, аудиторію та бажаний результат.</p></div></li>
-          <li><span class="step-number">02</span><div><strong>Структура та план</strong><p>Визначаємо формат сторінок, зміст і послідовність робіт.</p></div></li>
-          <li><span class="step-number">03</span><div><strong>Дизайн і розробка</strong><p>Створюю адаптивний сайт і перевіряю його на різних екранах.</p></div></li>
+          <li><span class="step-number">02</span><div><strong>Структура та план</strong><p>Визначаємо формат сторінок, зміст і послідовність роботи.</p></div></li>
+          <li><span class="step-number">03</span><div><strong>Дизайн і розробка</strong><p>Створюю адаптивний сайт і перевіряю його на різних пристроях.</p></div></li>
           <li><span class="step-number">04</span><div><strong>Перевірка та запуск</strong><p>Узгоджуємо деталі й готуємо сайт до публікації.</p></div></li>
         </ol>
       </div>
@@ -247,6 +251,10 @@
           <span class="eyebrow">Контакти</span>
           <h2 id="contact-title">Розкажіть про свій проєкт</h2>
           <p>Заповніть форму, щоб окреслити задачу. Разом визначимо, який сайт найкраще підійде саме вам.</p>
+          <a class="contact-phone" href="tel:+380632805829" aria-label="Зателефонувати Щукіній Тетяні">
+            <span>Телефон</span>
+            +380 63 280 58 29
+          </a>
         </div>
         <form class="contact-form" action="#" method="post">
           <div class="form-row">
