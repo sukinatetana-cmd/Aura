@@ -147,7 +147,7 @@
       .wrap { width: calc(100% - 36px); }
       .section { padding: 88px 0; }
       .menu-toggle { display: grid; place-items: center; }
-      .nav-links { position: absolute; z-index: 50; top: 76px; right: 18px; left: 18px; align-items: stretch; flex-direction: column; gap: 0; padding: 12px 20px; border: 1px solid rgba(255,255,255,.12); border-radius: 18px; background: rgba(7,28,50,.96); backdrop-filter: blur(24px); visibility: hidden; opacity: 0; transform: translateY(-8px); transition: opacity .2s ease, transform .2s ease, visibility 0s linear .2s; }
+      .nav-links { position: absolute; z-index: 50; top: 76px; right: 18px; left: 18px; align-items: stretch; flex-direction: column; gap: 0; padding: 12px 20px; border: 1px solid rgba(255,255,255,.12); border-radius: 18px; background: #071c32; backdrop-filter: blur(24px); visibility: hidden; opacity: 0; transform: translateY(-8px); transition: opacity .2s ease, transform .2s ease, visibility 0s linear .2s; }
       .nav-links.open { visibility: visible; opacity: 1; transform: translateY(0); transition-delay: 0s; }
       .nav-links a { display: block; padding: 11px 0; }
       .nav-phone { margin-top: 4px; }
@@ -167,6 +167,8 @@
       .hero { min-height: 760px; }
       h1 { font-size: clamp(1.75rem, 8vw, 3rem); }
       .hero-copy h1 span { max-width: 100%; overflow-wrap: normal; word-break: normal; }
+      .hero-copy h1 .hero-tagline { display: block; }
+      .hero-copy h1 .hero-word { display: block; font-size: 7vw; line-height: 1.12; white-space: nowrap; }
       h2 { font-size: clamp(2.15rem, 10vw, 3.2rem); }
       .hero-trust { gap: 20px; }
       .hero-trust strong { font-size: 1.05rem; }
@@ -221,7 +223,7 @@
       <div class="wrap hero-content">
         <div class="hero-copy">
           <span class="eyebrow">English · для дітей і підлітків</span>
-          <h1 id="hero-title">Англійська,<br><span>якою захочеться користуватися</span></h1>
+          <h1 id="hero-title">Англійська,<br><span class="hero-tagline">якою захочеться <span class="hero-word">користуватися</span></span></h1>
           <p class="hero-lead">Перетворюємо знання на впевнене спілкування: живі заняття, зрозумілі цілі та видимий прогрес кожного тижня.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#configurator">Підібрати заняття <span aria-hidden="true">↗</span></a>
@@ -240,7 +242,7 @@
       <div class="wrap philosophy-grid">
         <div>
           <span class="eyebrow">Методика</span>
-          <h2 id="method-title">Навчання через реальний досвід</h2>
+          <h2 id="method-title">Навчання через реальну практику</h2>
           <p class="philosophy-lead">Дитина не просто запам’ятовує правила — вона спілкується, ставить запитання, приймає рішення англійською й відчуває результат.</p>
         </div>
         <ol class="method-list">
