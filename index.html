@@ -147,8 +147,8 @@
       .wrap { width: calc(100% - 36px); }
       .section { padding: 88px 0; }
       .menu-toggle { display: grid; place-items: center; }
-      .nav-links { display: none; position: absolute; top: 76px; right: 18px; left: 18px; align-items: stretch; flex-direction: column; gap: 0; padding: 12px 20px; border: 1px solid rgba(255,255,255,.12); border-radius: 18px; background: rgba(7,28,50,.96); backdrop-filter: blur(16px); }
-      .nav-links.open { display: flex; }
+      .nav-links { position: absolute; z-index: 21; top: 76px; right: 18px; left: 18px; align-items: stretch; flex-direction: column; gap: 0; padding: 12px 20px; border: 1px solid rgba(255,255,255,.12); border-radius: 18px; background: rgba(7,28,50,.96); backdrop-filter: blur(16px); visibility: hidden; opacity: 0; transform: translateY(-8px); transition: opacity .2s ease, transform .2s ease, visibility 0s linear .2s; }
+      .nav-links.open { visibility: visible; opacity: 1; transform: translateY(0); transition-delay: 0s; }
       .nav-links a { display: block; padding: 11px 0; }
       .nav-phone { margin-top: 4px; }
       .orb { right: -210px; opacity: .55; }
@@ -227,7 +227,7 @@
             <a class="btn btn-outline" href="https://t.me/+380679167367" target="_blank" rel="noopener"><span class="messenger-dot"></span> Написати в Telegram</a>
           </div>
           <div class="hero-trust" aria-label="Переваги">
-            <div><strong>12+</strong><span>років досвіду</span></div>
+            <div><strong>20+</strong><span>років досвіду</span></div>
             <div><strong>1:1</strong><span>індивідуальний фокус</span></div>
             <div><strong>A1—C1</strong><span>рівні навчання</span></div>
           </div>
@@ -332,7 +332,7 @@
   <footer class="footer">
     <div class="wrap footer-inner">
       <span>© 2026 Щукіна Наталія Геннадіївна</span>
-      <a href="#home">Повернутися догори ↑</a>
+      <a href="#home">Наверх ↑</a>
     </div>
   </footer>
 
