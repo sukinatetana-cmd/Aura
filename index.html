@@ -3,310 +3,377 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#252825">
-  <meta name="description" content="Щукіна Тетяна — веброзробниця. Створення сайтів-візиток, лендингів і корпоративних сайтів із менеджерським підходом.">
-  <title>Щукіна Тетяна — Web Developer</title>
+  <meta name="theme-color" content="#071c32">
+  <meta name="description" content="Індивідуальні заняття англійської з Наталією Щукіною: від перших фраз до вільного спілкування.">
+  <title>Щукіна Наталія — Англійська для впевненого майбутнього</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
   <style>
     :root {
-      color-scheme: light;
-      --ink: #252825;
-      --paper: #f7f5ef;
-      --white: #fff;
-      --accent: #c1a168;
-      --muted: #686860;
-      --line: #dedbd2;
-      --dark: #292a26;
-      --serif: "Playfair Display", Georgia, serif;
-      --sans: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-      --wrap: 1160px;
+      --navy: #071c32;
+      --navy-2: #0b2746;
+      --blue: #5a82ff;
+      --cyan: #63d8ff;
+      --ice: #edf7ff;
+      --white: #ffffff;
+      --ink: #10253b;
+      --muted: #617286;
+      --gold: #ffd98a;
+      --line: rgba(16, 37, 59, .12);
+      --sans: "Manrope", system-ui, sans-serif;
+      --display: "Unbounded", system-ui, sans-serif;
+      --wrap: 1180px;
     }
-
     *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
-    body { margin: 0; color: var(--ink); background: var(--paper); font-family: var(--sans); font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; overflow-x: hidden; color: var(--ink); background: var(--white); font-family: var(--sans); line-height: 1.6; }
     a { color: inherit; }
-    button, input { font: inherit; }
-    .wrap { width: min(var(--wrap), calc(100% - 64px)); margin-inline: auto; }
-    .section { padding: 112px 0; }
-    .eyebrow { display: inline-flex; align-items: center; gap: 12px; color: var(--accent); font-size: .75rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
-    .eyebrow::before { width: 28px; height: 1px; background: currentColor; content: ""; }
-    h1, h2, h3, p { margin-top: 0; }
-    h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.12; }
-    h1 { max-width: 760px; margin: 25px 0; font-size: clamp(3.2rem, 7vw, 6.2rem); letter-spacing: -.045em; }
-    h1 em { color: var(--accent); font-style: normal; }
-    h2 { margin: 18px 0 22px; font-size: clamp(2.5rem, 5vw, 4.1rem); letter-spacing: -.035em; }
-    h3 { margin-bottom: 12px; font-size: 1.55rem; }
-    .lead { max-width: 610px; color: var(--muted); font-size: 1.1rem; }
-    .button { display: inline-flex; min-height: 54px; align-items: center; justify-content: center; gap: 12px; padding: 0 25px; border: 1px solid var(--accent); background: var(--accent); color: var(--ink); font-size: .9rem; font-weight: 700; text-decoration: none; transition: background .2s ease, color .2s ease, transform .2s ease; }
-    .button:hover { transform: translateY(-2px); background: transparent; color: var(--accent); }
-    .button-light { border-color: var(--white); background: var(--white); color: var(--ink); }
-    .button-light:hover { background: transparent; color: var(--white); }
-    .button-arrow { font-size: 1.2rem; line-height: 1; }
+    button, input, select { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    .wrap { width: min(var(--wrap), calc(100% - 48px)); margin-inline: auto; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 10px; color: var(--blue); font-size: .72rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    .eyebrow::before { width: 26px; height: 2px; background: currentColor; content: ""; }
+    h1, h2, h3 { margin-top: 0; line-height: 1.12; }
+    h1, h2 { font-family: var(--display); letter-spacing: -.055em; }
+    h1 { max-width: 820px; margin: 24px 0 24px; color: var(--white); font-size: clamp(3.2rem, 7.3vw, 6.8rem); }
+    h2 { margin: 18px 0 24px; font-size: clamp(2.4rem, 5vw, 4.6rem); }
+    h3 { margin-bottom: 10px; font-size: 1.14rem; }
+    .section { padding: 116px 0; }
+    .btn { display: inline-flex; min-height: 56px; align-items: center; justify-content: center; gap: 12px; padding: 0 24px; border: 1px solid transparent; border-radius: 999px; background: var(--white); color: var(--navy); font-size: .86rem; font-weight: 800; text-decoration: none; transition: .25s ease; }
+    .btn:hover { transform: translateY(-3px); box-shadow: 0 14px 35px rgba(60, 130, 255, .22); }
+    .btn-primary { background: var(--blue); color: var(--white); }
+    .btn-primary:hover { background: #6f91ff; }
+    .btn-outline { border-color: rgba(255, 255, 255, .38); background: rgba(255, 255, 255, .06); color: var(--white); backdrop-filter: blur(12px); }
 
-    .header { position: absolute; z-index: 10; inset: 0 0 auto; color: var(--white); }
-    .nav { min-height: 90px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgb(255 255 255 / 18%); }
-    .brand { display: inline-flex; align-items: center; gap: 12px; color: var(--white); font-size: .82rem; font-weight: 700; letter-spacing: .1em; text-decoration: none; }
-    .brand-mark { display: grid; width: 38px; height: 38px; place-items: center; border: 1px solid var(--accent); color: var(--accent); font-family: var(--serif); font-size: 1.25rem; }
-    .nav-links { display: flex; align-items: center; gap: 34px; margin: 0; padding: 0; list-style: none; }
-    .nav-links a { color: rgb(255 255 255 / 82%); font-size: .88rem; text-decoration: none; transition: color .2s ease; }
-    .nav-links a:hover { color: var(--accent); }
-    .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid rgb(255 255 255 / 35%); background: transparent; color: var(--white); cursor: pointer; }
+    .header { position: absolute; z-index: 20; inset: 0 0 auto; color: var(--white); }
+    .nav { min-height: 88px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(255, 255, 255, .15); }
+    .brand { display: flex; align-items: center; gap: 13px; font-size: .76rem; font-weight: 800; letter-spacing: .12em; text-decoration: none; text-transform: uppercase; }
+    .brand-mark { display: grid; width: 43px; height: 43px; place-items: center; border: 1px solid rgba(255, 255, 255, .42); border-radius: 50%; font-family: var(--display); font-size: 1.1rem; box-shadow: inset 0 0 20px rgba(99, 216, 255, .12); }
+    .nav-links { display: flex; align-items: center; gap: 28px; margin: 0; padding: 0; list-style: none; }
+    .nav-links a { color: rgba(255, 255, 255, .78); font-size: .82rem; font-weight: 700; text-decoration: none; }
+    .nav-links a:hover { color: var(--white); }
+    .nav-phone { color: var(--white) !important; }
+    .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid rgba(255, 255, 255, .3); border-radius: 50%; background: transparent; color: var(--white); }
 
-    .hero { min-height: 760px; min-height: max(760px, 94svh); display: flex; align-items: center; position: relative; overflow: hidden; background: linear-gradient(90deg, rgb(37 40 37 / 97%) 0%, rgb(37 40 37 / 89%) 53%, rgb(37 40 37 / 42%) 100%), radial-gradient(ellipse at 82% 55%, #827354 0%, #49463c 30%, #252825 67%); color: var(--white); }
-    .hero::after { position: absolute; right: 7%; bottom: 0; width: min(36vw, 490px); height: 74%; border: 1px solid rgb(193 161 104 / 38%); border-bottom: 0; content: ""; pointer-events: none; }
-    .hero-content { position: relative; z-index: 1; padding-top: 90px; padding-bottom: 70px; }
-    .hero-copy { max-width: 800px; }
-    .hero-copy > p { max-width: 560px; margin-bottom: 32px; color: rgb(255 255 255 / 72%); font-size: 1.12rem; }
-    .hero-note { display: flex; align-items: center; gap: 14px; margin-top: 54px; color: rgb(255 255 255 / 65%); font-size: .82rem; }
-    .hero-note::before { width: 42px; height: 1px; background: var(--accent); content: ""; }
+    .hero { position: relative; min-height: 820px; min-height: max(820px, 100svh); display: flex; align-items: center; overflow: hidden; background: var(--navy); color: var(--white); }
+    .hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .33; filter: saturate(.72) contrast(1.08); }
+    .hero::before { position: absolute; z-index: 1; inset: 0; background: linear-gradient(90deg, rgba(7,28,50,.98) 8%, rgba(7,28,50,.78) 55%, rgba(7,28,50,.18)), radial-gradient(circle at 78% 45%, rgba(99,216,255,.23), transparent 26%); content: ""; }
+    .orb { position: absolute; z-index: 1; right: 6%; width: 480px; height: 480px; border: 1px solid rgba(99,216,255,.26); border-radius: 50%; box-shadow: inset 0 0 110px rgba(90,130,255,.12), 0 0 90px rgba(99,216,255,.06); animation: orbFloat 8s ease-in-out infinite; }
+    .orb::before, .orb::after { position: absolute; border: 1px solid rgba(255,255,255,.12); border-radius: 50%; content: ""; }
+    .orb::before { inset: 48px; }
+    .orb::after { inset: 104px; box-shadow: 0 0 38px rgba(99,216,255,.25); }
+    .lens-flare { position: absolute; z-index: 2; right: 17%; top: 29%; width: 16px; height: 16px; border-radius: 50%; background: var(--white); box-shadow: 0 0 18px 7px var(--white), 0 0 44px 16px var(--cyan), 0 0 100px 36px rgba(90,130,255,.42); animation: flare 4.8s ease-in-out infinite; }
+    .hero-content { position: relative; z-index: 3; padding-top: 115px; }
+    .hero-copy { max-width: 820px; }
+    .hero-copy h1 span { display: inline-block; background: linear-gradient(100deg, #fff 12%, #a9dfff 48%, #fff 74%); background-size: 220% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: titleShine 5s ease-in-out infinite; }
+    .hero-lead { max-width: 610px; margin: 0 0 34px; color: rgba(255,255,255,.76); font-size: clamp(1.05rem, 2vw, 1.25rem); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .messenger-dot { width: 8px; height: 8px; border-radius: 50%; background: #61d8a5; box-shadow: 0 0 14px #61d8a5; }
+    .hero-trust { display: flex; gap: 36px; margin-top: 58px; }
+    .hero-trust strong { display: block; font-family: var(--display); font-size: 1.28rem; }
+    .hero-trust span { color: rgba(255,255,255,.58); font-size: .78rem; }
 
-    .intro { background: var(--white); }
-    .intro-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(50px, 9vw, 130px); align-items: start; }
-    .intro-aside { padding-top: 8px; }
-    .intro-aside p { max-width: 320px; margin-top: 25px; color: var(--muted); }
-    .intro-copy p { margin-bottom: 18px; color: var(--muted); }
-    .intro-copy .lead { color: var(--ink); font-size: 1.2rem; }
-    .services { background: #eeece5; }
-    .services-heading { display: flex; align-items: end; justify-content: space-between; gap: 35px; margin-bottom: 48px; }
-    .services-heading h2 { max-width: 560px; margin-bottom: 0; }
-    .services-heading p { max-width: 380px; margin-bottom: 4px; color: var(--muted); }
-    .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid #d5d1c7; border-bottom: 1px solid #d5d1c7; }
-    .service-card { min-height: 270px; padding: 32px 32px 34px 0; }
-    .service-card + .service-card { padding-left: 32px; border-left: 1px solid #d5d1c7; }
-    .service-number { display: block; margin-bottom: 38px; color: var(--accent); font-size: .8rem; font-weight: 700; letter-spacing: .12em; }
-    .service-card p { max-width: 300px; margin-bottom: 0; color: var(--muted); font-size: .94rem; }
+    .philosophy { background: var(--ice); }
+    .philosophy-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 90px; align-items: start; }
+    .philosophy-lead { color: var(--muted); font-size: 1.05rem; }
+    .method-list { margin: 0; padding: 0; border-top: 1px solid var(--line); list-style: none; }
+    .method-list li { display: grid; grid-template-columns: 58px 1fr; gap: 18px; padding: 25px 0; border-bottom: 1px solid var(--line); }
+    .method-list small { color: var(--blue); font-weight: 800; }
+    .method-list p { margin: 4px 0 0; color: var(--muted); }
 
-    .approach { background: var(--white); }
-    .approach-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(50px, 10vw, 145px); }
-    .approach-intro p { max-width: 390px; color: var(--muted); }
-    .steps { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
-    .steps li { display: grid; grid-template-columns: 58px 1fr; gap: 18px; padding: 22px 0; border-bottom: 1px solid var(--line); }
-    .step-number { color: var(--accent); font-size: .82rem; font-weight: 700; }
-    .steps strong { display: block; margin-bottom: 4px; font-size: 1rem; }
-    .steps p { margin: 0; color: var(--muted); font-size: .9rem; }
+    .progress-section { background: var(--navy); color: var(--white); }
+    .progress-section .eyebrow { color: var(--cyan); }
+    .progress-head { display: flex; align-items: end; justify-content: space-between; gap: 40px; margin-bottom: 50px; }
+    .progress-head h2 { max-width: 670px; margin-bottom: 0; }
+    .progress-head p { max-width: 340px; margin: 0 0 8px; color: rgba(255,255,255,.62); }
+    .progress-card { position: relative; min-height: 480px; overflow: hidden; border: 1px solid rgba(255,255,255,.12); border-radius: 28px; background: linear-gradient(135deg, #102e50, #091d35); }
+    .progress-split { position: absolute; inset: 0; }
+    .progress-before, .progress-after { position: absolute; inset: 0; display: grid; place-items: center; }
+    .progress-before { background: radial-gradient(circle at 50% 52%, #526173 0, #27384c 35%, #17283a 70%); }
+    .progress-after { width: var(--progress, 68%); overflow: hidden; background: radial-gradient(circle at 58% 48%, #79baff 0, #315fba 28%, #102d58 68%); }
+    .progress-after-inner { width: min(calc(100vw - 96px), calc(var(--wrap) - 2px)); min-width: 1084px; height: 100%; display: grid; place-items: center; }
+    .word-cloud { position: relative; width: 620px; height: 350px; }
+    .word-cloud span { position: absolute; opacity: .25; font-family: var(--display); font-size: clamp(1rem, 2.1vw, 2.2rem); text-shadow: 0 0 22px rgba(99,216,255,.18); transition: .35s ease; }
+    .word-cloud span:nth-child(1) { left: 4%; top: 48%; }
+    .word-cloud span:nth-child(2) { left: 28%; top: 18%; }
+    .word-cloud span:nth-child(3) { right: 8%; top: 38%; }
+    .word-cloud span:nth-child(4) { left: 38%; bottom: 12%; }
+    .word-cloud span:nth-child(5) { right: 18%; bottom: 3%; }
+    .progress-after .word-cloud span { opacity: .95; text-shadow: 0 0 30px rgba(99,216,255,.65); }
+    .progress-label { position: absolute; z-index: 3; bottom: 28px; padding: 9px 14px; border: 1px solid rgba(255,255,255,.16); border-radius: 999px; background: rgba(7,28,50,.58); backdrop-filter: blur(10px); font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    .progress-before .progress-label { left: 28px; }
+    .progress-after .progress-label { right: 28px; }
+    .slider-line { position: absolute; z-index: 5; left: var(--progress, 68%); top: 0; bottom: 0; width: 2px; background: var(--white); box-shadow: 0 0 20px 5px rgba(99,216,255,.7); transform: translateX(-1px); pointer-events: none; }
+    .slider-line::after { position: absolute; left: 50%; top: 50%; width: 74px; height: 74px; border: 1px solid rgba(255,255,255,.75); border-radius: 50%; background: rgba(90,130,255,.7); box-shadow: 0 0 35px rgba(99,216,255,.7); content: "↔"; display: grid; place-items: center; font-size: 1.35rem; transform: translate(-50%, -50%); }
+    .progress-range { position: absolute; z-index: 8; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; }
 
-    .contact { position: relative; overflow: hidden; background: var(--dark); color: var(--white); }
-    .contact::after { position: absolute; top: -150px; right: -120px; width: 480px; height: 480px; border: 1px solid rgb(193 161 104 / 22%); border-radius: 50%; box-shadow: 0 0 0 50px rgb(193 161 104 / 4%), 0 0 0 100px rgb(193 161 104 / 3%); content: ""; pointer-events: none; }
-    .contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(50px, 9vw, 125px); position: relative; z-index: 1; }
-    .contact-copy p { max-width: 390px; color: rgb(255 255 255 / 65%); }
-    .contact-copy h2 { max-width: 470px; }
-    .contact-phone { display: inline-flex; flex-direction: column; margin: 8px 0 22px; color: var(--white); font-family: var(--serif); font-size: 1.55rem; font-weight: 500; line-height: 1.25; text-decoration: none; }
-    .contact-phone span { margin-bottom: 4px; color: rgb(255 255 255 / 65%); font-family: var(--sans); font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
-    .contact-phone:hover { color: var(--accent); }
-    .contact-form { padding: 38px; background: #f7f5ef; color: var(--ink); }
-    .form-row { margin-bottom: 21px; }
-    .form-row label, .form-legend { display: block; margin-bottom: 8px; font-size: .86rem; font-weight: 700; }
-    .form-row input { width: 100%; min-height: 52px; padding: 12px 14px; border: 1px solid #d6d2c8; border-radius: 0; outline: none; background: var(--white); color: var(--ink); transition: border-color .2s ease, box-shadow .2s ease; }
-    .form-row input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgb(193 161 104 / 17%); }
-    .form-row input::placeholder { color: #85847d; }
-    .form-options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; margin: 0 0 25px; padding: 0; border: 0; }
-    .form-legend { margin-bottom: 12px; }
-    .radio-option { display: flex; align-items: center; gap: 9px; color: #4b4c46; font-size: .88rem; cursor: pointer; }
-    .radio-option input { width: 17px; height: 17px; margin: 0; accent-color: #9c7942; }
-    .contact-form .button { width: 100%; border: 0; cursor: pointer; }
-    .form-note { margin: 12px 0 0; color: var(--muted); font-size: .75rem; text-align: center; }
-    .footer { background: #20221f; color: rgb(255 255 255 / 68%); }
-    .footer-inner { min-height: 88px; display: flex; align-items: center; justify-content: center; text-align: center; }
-    .footer p { margin: 0; font-size: .84rem; }
+    .configurator { background: #f6f9fc; }
+    .config-grid { display: grid; grid-template-columns: .75fr 1.25fr; gap: 70px; align-items: center; }
+    .config-copy p { color: var(--muted); }
+    .config-panel { position: relative; overflow: hidden; border-radius: 28px; background: var(--navy); color: var(--white); box-shadow: 0 28px 70px rgba(7,28,50,.15); }
+    .config-panel::before { position: absolute; right: -90px; bottom: -140px; width: 380px; height: 380px; border: 1px solid rgba(99,216,255,.22); border-radius: 50%; box-shadow: inset 0 0 80px rgba(90,130,255,.12); content: ""; }
+    .config-inner { position: relative; z-index: 1; padding: 38px; }
+    .field-label { display: block; margin-bottom: 12px; color: rgba(255,255,255,.68); font-size: .72rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    .age-options, .goal-options { display: grid; gap: 10px; margin-bottom: 28px; }
+    .age-options { grid-template-columns: repeat(4, 1fr); }
+    .goal-options { grid-template-columns: repeat(3, 1fr); }
+    .choice { position: relative; }
+    .choice input { position: absolute; opacity: 0; }
+    .choice span { min-height: 54px; display: grid; place-items: center; padding: 8px 12px; border: 1px solid rgba(255,255,255,.14); border-radius: 12px; background: rgba(255,255,255,.04); color: rgba(255,255,255,.74); font-size: .78rem; font-weight: 800; text-align: center; cursor: pointer; transition: .2s ease; }
+    .choice input:checked + span { border-color: var(--cyan); background: rgba(99,216,255,.16); color: var(--white); box-shadow: 0 0 22px rgba(99,216,255,.12); }
+    .recommendation { display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: end; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.12); }
+    .recommendation small { color: var(--cyan); font-weight: 800; }
+    .recommendation strong { display: block; margin-top: 4px; font-family: var(--display); font-size: 1.28rem; }
+    .recommendation .btn { min-height: 48px; }
 
+    .contact { position: relative; overflow: hidden; background: var(--blue); color: var(--white); }
+    .contact::before { position: absolute; right: -90px; bottom: -300px; width: 700px; height: 700px; border: 1px solid rgba(255,255,255,.16); border-radius: 50%; box-shadow: 0 0 0 80px rgba(255,255,255,.03), 0 0 0 160px rgba(255,255,255,.02); content: ""; }
+    .contact-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr .72fr; gap: 70px; align-items: center; }
+    .contact h2 { max-width: 700px; }
+    .contact-lead { max-width: 530px; color: rgba(255,255,255,.75); }
+    .contact-card { padding: 34px; border: 1px solid rgba(255,255,255,.18); border-radius: 24px; background: rgba(7,28,50,.16); backdrop-filter: blur(16px); }
+    .phone-link { display: block; margin-bottom: 22px; font-family: var(--display); font-size: clamp(1.25rem, 2.5vw, 2.05rem); letter-spacing: -.04em; text-decoration: none; }
+    .messengers { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .messenger { min-height: 58px; display: flex; align-items: center; justify-content: center; gap: 10px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; background: var(--white); color: var(--navy); font-size: .82rem; font-weight: 800; text-decoration: none; transition: .2s ease; }
+    .messenger:hover { transform: translateY(-3px); }
+    .footer { background: #051425; color: rgba(255,255,255,.55); }
+    .footer-inner { min-height: 80px; display: flex; align-items: center; justify-content: space-between; gap: 20px; font-size: .78rem; }
+
+    @keyframes orbFloat { 50% { transform: translateY(-18px) scale(1.025); } }
+    @keyframes flare { 0%,100% { opacity: .72; transform: scale(.72); } 50% { opacity: 1; transform: scale(1.14); } }
+    @keyframes titleShine { 0%,20% { background-position: 100% 0; } 65%,100% { background-position: -100% 0; } }
     @media (max-width: 900px) {
-      .wrap { width: min(var(--wrap), calc(100% - 44px)); }
+      .wrap { width: calc(100% - 36px); }
       .section { padding: 88px 0; }
       .menu-toggle { display: grid; place-items: center; }
-      .nav-links { display: none; position: absolute; top: 76px; right: 22px; left: 22px; align-items: stretch; gap: 0; padding: 10px 20px; background: #292a26; }
-      .nav-links.open { display: flex; flex-direction: column; }
-      .nav-links a { display: block; padding: 12px 0; }
-      .intro-grid, .approach-grid, .contact-grid { grid-template-columns: 1fr; gap: 38px; }
-      .intro-aside p { max-width: 550px; }
-      .contact-grid { gap: 32px; }
+      .nav-links { display: none; position: absolute; top: 76px; right: 18px; left: 18px; align-items: stretch; flex-direction: column; gap: 0; padding: 12px 20px; border: 1px solid rgba(255,255,255,.12); border-radius: 18px; background: rgba(7,28,50,.96); backdrop-filter: blur(16px); }
+      .nav-links.open { display: flex; }
+      .nav-links a { display: block; padding: 11px 0; }
+      .nav-phone { margin-top: 4px; }
+      .orb { right: -210px; opacity: .55; }
+      .lens-flare { right: 18%; }
+      .philosophy-grid, .config-grid, .contact-grid { grid-template-columns: 1fr; gap: 42px; }
+      .progress-head { align-items: start; flex-direction: column; }
+      .progress-card { min-height: 430px; }
+      .progress-after-inner { width: calc(100vw - 36px); min-width: 864px; }
     }
     @media (max-width: 600px) {
-      .wrap { width: calc(100% - 36px); }
+      .wrap { width: calc(100% - 32px); }
       .section { padding: 72px 0; }
       .nav { min-height: 76px; }
-      .brand { font-size: .73rem; }
-      .hero { min-height: 720px; min-height: max(720px, 94svh); }
-      .hero::after { right: -28%; width: 70%; height: 62%; }
-      .hero-content { padding-top: 76px; padding-bottom: 45px; }
-      h1 { font-size: clamp(3.1rem, 14vw, 4.5rem); }
-      h2 { font-size: clamp(2.45rem, 11vw, 3.35rem); }
-      .hero-copy > p { font-size: 1rem; }
-      .hero-note { margin-top: 40px; }
-      .services-heading { align-items: start; flex-direction: column; }
-      .service-grid { grid-template-columns: 1fr; }
-      .service-card, .service-card + .service-card { min-height: auto; padding: 25px 0; border-left: 0; }
-      .service-card + .service-card { border-top: 1px solid #d5d1c7; }
-      .service-number { margin-bottom: 18px; }
-      .steps li { grid-template-columns: 38px 1fr; gap: 10px; }
-      .contact-form { padding: 25px 20px; }
-      .form-options { grid-template-columns: 1fr; gap: 12px; }
-      .footer-inner { min-height: 78px; }
-      .footer p { font-size: .76rem; }
-      .contact-phone { font-size: 1.35rem; }
+      .brand { font-size: .66rem; }
+      .brand-mark { width: 39px; height: 39px; }
+      .hero { min-height: 760px; }
+      h1 { font-size: clamp(2.75rem, 13vw, 4.2rem); }
+      h2 { font-size: clamp(2.15rem, 10vw, 3.2rem); }
+      .hero-trust { gap: 20px; }
+      .hero-trust strong { font-size: 1.05rem; }
+      .hero-actions .btn { width: 100%; }
+      .method-list li { grid-template-columns: 42px 1fr; }
+      .progress-head { margin-bottom: 32px; }
+      .progress-card { min-height: 390px; border-radius: 20px; }
+      .progress-after-inner { width: calc(100vw - 32px); min-width: 568px; }
+      .word-cloud { width: 100%; height: 300px; }
+      .progress-label { bottom: 18px; }
+      .progress-before .progress-label { left: 16px; }
+      .progress-after .progress-label { right: 16px; }
+      .age-options { grid-template-columns: 1fr 1fr; }
+      .goal-options { grid-template-columns: 1fr; }
+      .config-inner { padding: 24px 20px; }
+      .recommendation { grid-template-columns: 1fr; }
+      .recommendation .btn { width: 100%; }
+      .messengers { grid-template-columns: 1fr; }
+      .contact-card { padding: 26px 20px; }
+      .footer-inner { min-height: 90px; align-items: flex-start; flex-direction: column; justify-content: center; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      *, *::before, *::after { transition-duration: .01ms !important; }
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
     }
   </style>
 </head>
 <body>
   <header class="header">
     <nav class="nav wrap" aria-label="Головна навігація">
-      <a class="brand" href="#home" aria-label="Щукіна Тетяна — на головну">
-        <span class="brand-mark" aria-hidden="true">Т</span>
-        <span>ЩУКІНА ТЕТЯНА</span>
+      <a class="brand" href="#home" aria-label="На головну">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span>Щукіна Наталія</span>
       </a>
-      <button class="menu-toggle" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav-links">
-        <span aria-hidden="true">☰</span>
-      </button>
+      <button class="menu-toggle" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav-links">☰</button>
       <ul class="nav-links" id="nav-links">
-        <li><a href="#about">Про мене</a></li>
-        <li><a href="#services">Послуги</a></li>
-        <li><a href="#approach">Підхід</a></li>
-        <li><a href="#contact">Контакти</a></li>
+        <li><a href="#method">Підхід</a></li>
+        <li><a href="#progress">Результат</a></li>
+        <li><a href="#configurator">Програма</a></li>
+        <li><a class="nav-phone" href="tel:+380679167367">+380 67 916 73 67</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
     <section class="hero" id="home" aria-labelledby="hero-title">
+      <video class="hero-video" autoplay muted loop playsinline poster="" aria-hidden="true">
+        <source src="https://cdn.coverr.co/videos/coverr-a-girl-reading-a-book-1575/1080p.mp4" type="video/mp4">
+      </video>
+      <div class="orb" aria-hidden="true"></div>
+      <div class="lens-flare" aria-hidden="true"></div>
       <div class="wrap hero-content">
         <div class="hero-copy">
-          <span class="eyebrow">Web Developer · Менеджерський підхід</span>
-          <h1 id="hero-title">Створюю сайти, які <em>працюють</em> для вашого бізнесу</h1>
-          <p>Допомагаю перетворити ідею на зрозумілий, сучасний сайт — від першого обговорення до запуску.</p>
-          <a class="button" href="#contact">Обговорити проєкт <span class="button-arrow" aria-hidden="true">↗</span></a>
-          <div class="hero-note">Продуманий процес. Увага до кожної деталі.</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section intro" id="about" aria-labelledby="about-title">
-      <div class="wrap intro-grid">
-        <div class="intro-aside">
-          <span class="eyebrow">Про мене</span>
-          <h2 id="about-title">Веброзробка з розумінням вашої цілі</h2>
-          <p>Я Щукіна Тетяна, веброзробниця. Поєдную технічну роботу з менеджерським підходом до проєкту.</p>
-        </div>
-        <div class="intro-copy">
-          <p class="lead">Для мене хороший сайт — це не лише гарний вигляд, а й чітка структура, зручність для відвідувачів та продуманий шлях до взаємодії з вашим бізнесом.</p>
-          <p>На старті узгоджуємо завдання, формат і пріоритети. Далі рухаємося послідовно: плануємо сторінки, створюємо дизайн і розробляємо сайт, який коректно працює на різних пристроях.</p>
-          <p>Ви розумієте, що відбувається на кожному етапі, і отримуєте результат, підготовлений до запуску.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section services" id="services" aria-labelledby="services-title">
-      <div class="wrap">
-        <div class="services-heading">
-          <div>
-            <span class="eyebrow">Послуги</span>
-            <h2 id="services-title">Формат сайту під ваші задачі</h2>
+          <span class="eyebrow">English · для дітей і підлітків</span>
+          <h1 id="hero-title">Англійська,<br><span>якою захочеться користуватися</span></h1>
+          <p class="hero-lead">Перетворюємо знання на впевнене спілкування: живі заняття, зрозумілі цілі та видимий прогрес кожного тижня.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#configurator">Підібрати заняття <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-outline" href="https://t.me/+380679167367" target="_blank" rel="noopener"><span class="messenger-dot"></span> Написати в Telegram</a>
           </div>
-          <p>Підберемо структуру та обсяг робіт відповідно до вашого бізнесу й цілей.</p>
-        </div>
-        <div class="service-grid">
-          <article class="service-card">
-            <span class="service-number">01 / ОДНА СТОРІНКА</span>
-            <h3>Сайт-візитка</h3>
-            <p>Компактна сторінка, щоб розповісти про вас, ваші послуги та залишити контакти.</p>
-          </article>
-          <article class="service-card">
-            <span class="service-number">02 / ФОКУС НА ДІЇ</span>
-            <h3>Лендинг</h3>
-            <p>Цілісна сторінка, яка презентує одну пропозицію та допомагає відвідувачу зробити наступний крок.</p>
-          </article>
-          <article class="service-card">
-            <span class="service-number">03 / ДЛЯ КОМАНДИ</span>
-            <h3>Корпоративний сайт</h3>
-            <p>Структурований багатосторінковий сайт для компанії, її напрямів, команди та клієнтів.</p>
-          </article>
+          <div class="hero-trust" aria-label="Переваги">
+            <div><strong>12+</strong><span>років досвіду</span></div>
+            <div><strong>1:1</strong><span>індивідуальний фокус</span></div>
+            <div><strong>A1—C1</strong><span>рівні навчання</span></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section approach" id="approach" aria-labelledby="approach-title">
-      <div class="wrap approach-grid">
-        <div class="approach-intro">
-          <span class="eyebrow">Мій підхід</span>
-          <h2 id="approach-title">Прозоро від ідеї до запуску</h2>
-          <p>Зрозумілі етапи та регулярна комунікація допомагають тримати спільний фокус на результаті.</p>
+    <section class="section philosophy" id="method" aria-labelledby="method-title">
+      <div class="wrap philosophy-grid">
+        <div>
+          <span class="eyebrow">Методика</span>
+          <h2 id="method-title">Навчання через реальний досвід</h2>
+          <p class="philosophy-lead">Дитина не просто запам’ятовує правила — вона спілкується, ставить запитання, приймає рішення англійською й відчуває результат.</p>
         </div>
-        <ol class="steps">
-          <li><span class="step-number">01</span><div><strong>Знайомство та цілі</strong><p>Обговорюємо ваш запит, аудиторію та бажаний результат.</p></div></li>
-          <li><span class="step-number">02</span><div><strong>Структура та план</strong><p>Визначаємо формат сторінок, зміст і послідовність роботи.</p></div></li>
-          <li><span class="step-number">03</span><div><strong>Дизайн і розробка</strong><p>Створюю адаптивний сайт і перевіряю його на різних пристроях.</p></div></li>
-          <li><span class="step-number">04</span><div><strong>Перевірка та запуск</strong><p>Узгоджуємо деталі й готуємо сайт до публікації.</p></div></li>
+        <ol class="method-list">
+          <li><small>01</small><div><h3>Діагностика рівня</h3><p>Коротка розмова та практичне завдання показують сильні сторони й зони росту.</p></div></li>
+          <li><small>02</small><div><h3>Персональний маршрут</h3><p>План формуємо навколо віку, темпу та цілі дитини, а не шаблонної програми.</p></div></li>
+          <li><small>03</small><div><h3>Регулярна практика</h3><p>Граматика працює всередині розмови, ігрових ситуацій і мікропроєктів.</p></div></li>
+          <li><small>04</small><div><h3>Вимірюваний прогрес</h3><p>Після кожного етапу бачимо, що саме змінилося, і визначаємо наступний крок.</p></div></li>
         </ol>
+      </div>
+    </section>
+
+    <section class="section progress-section" id="progress" aria-labelledby="progress-title">
+      <div class="wrap">
+        <div class="progress-head">
+          <div><span class="eyebrow">Еволюція знань</span><h2 id="progress-title">Від “know what” до “know how”</h2></div>
+          <p>Посуньте повзунок і порівняйте рівень впевненості до та після навчального маршруту.</p>
+        </div>
+        <div class="progress-card" id="progress-card">
+          <div class="progress-split">
+            <div class="progress-before">
+              <div class="word-cloud" aria-hidden="true">
+                <span>Sorry</span><span>repeat</span><span>What?</span><span>basic</span><span>nervous</span>
+              </div>
+              <span class="progress-label">Старт</span>
+            </div>
+            <div class="progress-after" id="progress-after">
+              <div class="progress-after-inner">
+                <div class="word-cloud" aria-hidden="true">
+                  <span>confident</span><span>creative</span><span>fluent</span><span>curious</span><span>expressive</span>
+                </div>
+              </div>
+              <span class="progress-label">Результат</span>
+            </div>
+          </div>
+          <div class="slider-line" id="slider-line" aria-hidden="true"></div>
+          <input class="progress-range" id="progress-range" type="range" min="8" max="92" value="68" aria-label="Порівняти рівень до та після">
+        </div>
+      </div>
+    </section>
+
+    <section class="section configurator" id="configurator" aria-labelledby="config-title">
+      <div class="wrap config-grid">
+        <div class="config-copy">
+          <span class="eyebrow">Knowledge configurator</span>
+          <h2 id="config-title">Створіть маршрут для вашої дитини</h2>
+          <p>Оберіть вік і основну ціль — система запропонує формат подальшої роботи.</p>
+        </div>
+        <div class="config-panel">
+          <div class="config-inner">
+            <span class="field-label">Вік дитини</span>
+            <div class="age-options" role="radiogroup" aria-label="Вік дитини">
+              <label class="choice"><input type="radio" name="age" value="Початківець"><span>5–7 років</span></label>
+              <label class="choice"><input type="radio" name="age" value="Молодша школа" checked><span>8–10 років</span></label>
+              <label class="choice"><input type="radio" name="age" value="Підліток"><span>11–13 років</span></label>
+              <label class="choice"><input type="radio" name="age" value="Старша школа"><span>14–17 років</span></label>
+            </div>
+            <span class="field-label">Головна ціль</span>
+            <div class="goal-options" role="radiogroup" aria-label="Мета навчання">
+              <label class="choice"><input type="radio" name="goal" value="Розмовна впевненість" checked><span>Розмовна впевненість</span></label>
+              <label class="choice"><input type="radio" name="goal" value="Шкільна програма"><span>Шкільна програма</span></label>
+              <label class="choice"><input type="radio" name="goal" value="Підготовка до іспиту"><span>Підготовка до іспиту</span></label>
+            </div>
+            <div class="recommendation" aria-live="polite">
+              <div><small>Рекомендований формат</small><strong id="recommendation">Молодша школа · розмовний курс</strong></div>
+              <a class="btn btn-primary" id="recommendation-link" href="https://t.me/+380679167367" target="_blank" rel="noopener">Записатися ↗</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
     <section class="section contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap contact-grid">
-        <div class="contact-copy">
-          <span class="eyebrow">Контакти</span>
-          <h2 id="contact-title">Розкажіть про свій проєкт</h2>
-          <p>Заповніть форму, щоб окреслити задачу. Разом визначимо, який сайт найкраще підійде саме вам.</p>
-          <a class="contact-phone" href="tel:+380632805829" aria-label="Зателефонувати Щукіній Тетяні">
-            <span>Телефон</span>
-            +380 63 280 58 29
-          </a>
+        <div>
+          <span class="eyebrow" style="color:#fff">VIP booking</span>
+          <h2 id="contact-title">Знайдімо ключ до впевненого English</h2>
+          <p class="contact-lead">Напишіть у зручний месенджер або зателефонуйте. Перший формат і цілі навчання ми обговоримо коротко й без зайвих полів.</p>
         </div>
-        <form class="contact-form" action="#" method="post">
-          <div class="form-row">
-            <label for="name">Ваше ім'я</label>
-            <input id="name" name="name" type="text" placeholder="Як до вас звертатися?" autocomplete="name" required>
+        <div class="contact-card">
+          <a class="phone-link" href="tel:+380679167367">+380 67 916 73 67</a>
+          <div class="messengers">
+            <a class="messenger" href="https://t.me/+380679167367" target="_blank" rel="noopener">Telegram <span aria-hidden="true">↗</span></a>
+            <a class="messenger" href="viber://chat?number=%2B380679167367" target="_blank" rel="noopener">Viber <span aria-hidden="true">↗</span></a>
           </div>
-          <div class="form-row">
-            <label for="contact-detail">Телефон або email</label>
-            <input id="contact-detail" name="contact" type="text" placeholder="Контакт для зв'язку" autocomplete="email" required>
-          </div>
-          <fieldset class="form-options">
-            <legend class="form-legend">Який сайт вас цікавить?</legend>
-            <label class="radio-option"><input type="radio" name="project-type" value="Сайт-візитка" required> <span>Сайт-візитка</span></label>
-            <label class="radio-option"><input type="radio" name="project-type" value="Лендинг"> <span>Лендинг</span></label>
-            <label class="radio-option"><input type="radio" name="project-type" value="Корпоративний сайт"> <span>Корпоративний сайт</span></label>
-            <label class="radio-option"><input type="radio" name="project-type" value="Ще не визначилася"> <span>Ще не визначилася</span></label>
-          </fieldset>
-          <button class="button" type="submit">Надіслати запит <span class="button-arrow" aria-hidden="true">↗</span></button>
-          <p class="form-note">Натискаючи кнопку, ви погоджуєтеся на зв'язок щодо вашого запиту.</p>
-        </form>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <p>© 2026 Щукіна Тетяна. Web Developer · Менеджерський підхід</p>
+      <span>© 2026 Щукіна Наталія Геннадіївна</span>
+      <a href="#home">Повернутися догори ↑</a>
     </div>
   </footer>
 
   <script>
-    (() => {
-      const button = document.querySelector('.menu-toggle');
-      const menu = document.querySelector('.nav-links');
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+    menuToggle.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(open));
+      menuToggle.setAttribute("aria-label", open ? "Закрити меню" : "Відкрити меню");
+    });
+    navLinks.addEventListener("click", (event) => {
+      if (event.target.matches("a")) {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      }
+    });
 
-      if (!button || !menu) return;
+    const progressCard = document.getElementById("progress-card");
+    const progressRange = document.getElementById("progress-range");
+    const updateProgress = () => {
+      progressCard.style.setProperty("--progress", `${progressRange.value}%`);
+    };
+    progressRange.addEventListener("input", updateProgress);
+    updateProgress();
 
-      button.addEventListener('click', () => {
-        const isOpen = button.getAttribute('aria-expanded') === 'true';
-        button.setAttribute('aria-expanded', String(!isOpen));
-        button.setAttribute('aria-label', isOpen ? 'Відкрити меню' : 'Закрити меню');
-        menu.classList.toggle('open', !isOpen);
-      });
-
-      menu.querySelectorAll('a').forEach((link) => {
-        link.addEventListener('click', () => {
-          button.setAttribute('aria-expanded', 'false');
-          button.setAttribute('aria-label', 'Відкрити меню');
-          menu.classList.remove('open');
-        });
-      });
-    })();
+    const ageInputs = [...document.querySelectorAll('input[name="age"]')];
+    const goalInputs = [...document.querySelectorAll('input[name="goal"]')];
+    const recommendation = document.getElementById("recommendation");
+    const recommendationLink = document.getElementById("recommendation-link");
+    const updateRecommendation = () => {
+      const age = ageInputs.find((input) => input.checked)?.value || "Молодша школа";
+      const goal = goalInputs.find((input) => input.checked)?.value || "Розмовна впевненість";
+      const goalText = goal === "Шкільна програма" ? "шкільний курс" : goal === "Підготовка до іспиту" ? "курс підготовки" : "розмовний курс";
+      const text = `${age} · ${goalText}`;
+      recommendation.textContent = text;
+      const message = encodeURIComponent(`Доброго дня! Хочу підібрати заняття англійської. Вік: ${age}. Ціль: ${goal}.`);
+      recommendationLink.href = `https://t.me/+380679167367?text=${message}`;
+    };
+    [...ageInputs, ...goalInputs].forEach((input) => input.addEventListener("change", updateRecommendation));
+    updateRecommendation();
   </script>
 </body>
 </html>
