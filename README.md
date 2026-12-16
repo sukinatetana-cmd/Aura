@@ -1,16 +1,21 @@
-# Aura
-Професійне прибирання 
-# Aura — landing page for English tutor
+# Aura — преміальний клінінг у Києві
 
-Production-ready static landing page for Щукіна Наталія Геннадіївна.
+Адаптивний корпоративний лендінг клінінгової компанії Aura. Сторінка побудована на семантичному HTML, CSS та невеликому vanilla JavaScript без залежностей і кроку збірки.
 
-## Visual direction
+## Структура сторінки
 
-- **Fonts:** Manrope for UI copy, Unbounded for display headings.
-- **Core palette:** Navy `#071C32`, deep navy `#0B2746`, royal blue `#5A82FF`, cyan `#63D8FF`, ice `#EDF7FF`, white `#FFFFFF`, gold `#FFD98A`.
-- **Visual language:** precise geometry, atmospheric blur, radial orbs, cyan lens flare, slim tracking and rounded controls.
-- **Motion:** slow orb float, animated title highlight, interactive before/after progress slider, 3D-like depth, and restrained UI hover transitions.
-- **Accessibility:** semantic sections, keyboard labels, reduced-motion support, responsive navigation and a range control for the progress comparison.
+- Головний екран із позиціонуванням бренду та прямим закликом зв'язатися.
+- Послуги: регулярне, генеральне, після ремонту, до/після переїзду, офісне та індивідуальне прибирання.
+- Філософія сервісу й етапи замовлення.
+- FAQ з нативними HTML-розкривними панелями.
+- Контактний блок із дзвінком і переходом у WhatsApp.
+
+## Дизайн і доступність
+
+- Тепла палітра, стримані зелені акценти, типографіка Playfair Display та DM Sans.
+- Адаптивна навігація, семантичні секції, текстові альтернативи зображень і видимий фокус клавіатури.
+- Підтримка системного налаштування зменшеного руху.
+- Ілюстрації інтер'єрів — локальні SVG у `assets/`; для шрифтів використовуються системні стеки, тому сторінка не залежить від сторонніх CDN.
 
 ## Local preview
 
