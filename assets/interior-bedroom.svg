@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eee8dd"/><stop offset="1" stop-color="#d8d1c4"/></linearGradient>
+    <linearGradient id="linen" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f8f5ed"/><stop offset="1" stop-color="#d8cfc0"/></linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5d5" stop-opacity=".7"/><stop offset="1" stop-color="#fff5d5" stop-opacity="0"/></linearGradient>
+  </defs>
+  <path fill="url(#wall)" d="M0 0h1200v1000H0z"/>
+  <path fill="#d4c5ae" d="M0 770h1200v230H0z"/>
+  <path fill="#eee6d8" d="M0 805h1200v195H0z"/>
+  <path fill="#c9b89d" d="M160 112h277v475H160z"/>
+  <path fill="#dce4dc" d="M181 133h235v431H181z"/>
+  <circle cx="330" cy="235" r="42" fill="#eee2c3"/>
+  <path fill="#9eaf9d" d="M181 406c71-61 152-53 235 12v146H181V406Z"/>
+  <path fill="#788c78" d="M181 464c79-38 157-27 235 35v65H181v-100Z"/>
+  <path fill="url(#light)" d="m409 370 381 167 410 299H183z"/>
+  <path fill="#ad9a7c" d="M285 650h626v191H285z"/>
+  <path fill="#d5c7b3" d="M257 609c0-34 27-61 61-61h542c34 0 61 27 61 61v222H257V609Z"/>
+  <path fill="url(#linen)" d="M293 604c0-21 17-38 38-38h516c21 0 38 17 38 38v226H293V604Z"/>
+  <path fill="#e8e0d3" d="M326 586h172v86H326zM512 586h172v86H512z"/>
+  <path fill="#b5a48a" d="M255 682h654v29H255z"/>
+  <path fill="#f5f1e8" d="M500 685h407v144H500z"/>
+  <path fill="#e1d7c8" d="M500 685c68 26 120 30 180 19 72-13 142-5 227 24v101H500V685Z"/>
+  <path fill="#a29174" d="M328 825h17v91h-17zM827 825h17v91h-17z"/>
+  <path fill="#bbaa8e" d="M132 725h94v101h-94z"/>
+  <path fill="#f0e8da" d="M145 687h69l21 39h-111l21-39Z"/>
+  <path fill="#e8ddca" d="M171 644h18v43h-18z"/>
+  <path fill="#f5f0e6" d="M151 634c0-20 14-34 29-34s29 14 29 34v12h-58v-12Z"/>
+  <path fill="#8c9a83" d="M1010 760c-2-75 1-129-25-185 38 25 59 52 77 91 0-51 7-92 24-131 20 50 25 97 20 151 22-46 48-75 83-94-12 59-22 116-21 168h-158Z"/>
+  <path fill="#516b59" d="M1041 768c20-54 31-105 48-160 10 54 18 106 23 160h-71Z"/>
+  <path fill="#89765b" d="M1080 775h17v69h-17z"/>
+  <path fill="#af9b7d" d="M1062 843h53l-9 27h-37l-7-27Z"/>
+</svg>
