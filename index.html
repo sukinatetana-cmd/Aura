@@ -53,11 +53,11 @@
     .section { padding: clamp(76px, 9vw, 132px) 0; }
     .eyebrow { display: inline-flex; align-items: center; gap: 12px; color: var(--gold-dark); font-size: 10px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
     .eyebrow::before { width: 30px; height: 1px; background: currentColor; content: ""; }
-    .button { min-height: 54px; display: inline-flex; align-items: center; justify-content: center; gap: 18px; padding: 0 22px; border: 1px solid var(--gold); background: var(--gold); color: var(--charcoal); font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; cursor: pointer; transition: background .25s ease, color .25s ease, border-color .25s ease, transform .25s ease; }
+    .button { min-height: 54px; display: inline-flex; align-items: center; justify-content: center; gap: 18px; padding: 0 22px; border: 1px solid var(--gold); background: var(--gold); color: var(--charcoal); font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; cursor: pointer; transition: background .25s ease, color .25s ease, border-color .25s ease, transform .25s ease; }
     .button:hover { transform: translateY(-2px); border-color: var(--white); background: var(--white); }
     .button-quiet { border-color: rgba(255,255,255,.52); background: transparent; color: var(--white); }
     .button-quiet:hover { border-color: var(--white); background: var(--white); color: var(--ink); }
-    .text-link { display: inline-flex; align-items: center; gap: 12px; width: fit-content; border-bottom: 1px solid var(--gold-dark); padding-bottom: 6px; font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; transition: gap .25s ease; }
+    .text-link { display: inline-flex; align-items: center; gap: 12px; width: fit-content; border-bottom: 1px solid var(--gold-dark); padding-bottom: 6px; font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; transition: gap .25s ease; }
     .text-link:hover { gap: 19px; }
     a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold-dark); outline-offset: 4px; }
     .skip-link { position: fixed; z-index: 100; top: 10px; left: 10px; padding: 10px 14px; transform: translateY(-150%); background: var(--paper); }
@@ -147,7 +147,7 @@
     .contact-copy h2 { max-width: 550px; }
     .contact-copy > p { max-width: 430px; margin-bottom: 28px; color: rgba(255,255,255,.64); font-size: 14px; }
     .contact-links { display: flex; flex-wrap: wrap; gap: 22px; }
-    .contact-links a { border-bottom: 1px solid var(--gold); padding-bottom: 5px; color: var(--gold); font-size: 11px; }
+    .contact-links a { border-bottom: 1px solid var(--gold); padding-bottom: 5px; color: var(--gold); font-size: 11px; white-space: nowrap; }
     .form-stack { display: grid; gap: 26px; }
     .form-card { border: 1px solid var(--line-dark); padding: clamp(22px, 3vw, 34px); }
     .form-card h3 { margin-bottom: 19px; font-size: 25px; }
@@ -173,9 +173,9 @@
     @media (max-width: 900px) {
       .container { width: min(var(--content), calc(100% - 48px)); }
       .nav { grid-template-columns: 1fr auto auto; }
-      .menu-toggle { width: 42px; height: 42px; display: grid; place-content: center; gap: 5px; border: 1px solid rgba(255,255,255,.3); background: transparent; cursor: pointer; }
+      .menu-toggle { position: relative; z-index: 2; width: 42px; height: 42px; display: grid; place-content: center; gap: 5px; border: 1px solid rgba(255,255,255,.3); background: transparent; cursor: pointer; }
       .menu-toggle span { width: 18px; height: 1px; display: block; background: var(--white); }
-      .nav-list { position: absolute; top: 84px; right: 24px; left: 24px; display: none; align-items: stretch; gap: 0; border: 1px solid var(--line-dark); background: var(--graphite); }
+      .nav-list { position: fixed; z-index: 1; inset: 0; display: none; align-content: start; gap: 0; overflow-y: auto; padding: 100px 24px 24px; background: rgba(13,13,14,.94); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
       .nav-list.is-open { display: grid; }
       .nav-list a { display: block; padding: 15px 18px; border-bottom: 1px solid var(--line-dark); }
       .nav-list li:last-child a { border-bottom: 0; }
@@ -197,7 +197,7 @@
       .brand-name strong { font-size: 10px; }
       .brand-name small { font-size: 6px; }
       .nav-contact { display: none; }
-      .nav-list { top: 70px; right: 18px; left: 18px; }
+      .nav-list { padding: 86px 18px 24px; }
       .hero { min-height: 760px; min-height: max(720px, 94svh); }
       .hero-inner { padding-top: 118px; padding-bottom: 52px; }
       .hero-video { object-position: 57% center; }
@@ -206,6 +206,7 @@
       .hero-actions { display: grid; grid-template-columns: 1fr; max-width: 330px; gap: 9px; }
       .hero-note { width: 235px; font-size: 16px; }
       .intro-grid { grid-template-columns: 1fr; gap: 22px; }
+      .intro-copy h2 { font-size: clamp(2.15rem, 9.5vw, 3.4rem); line-height: 1.02; }
       .section-heading { margin-bottom: 28px; }
       .section-heading > p { max-width: 360px; }
       .tag-row { gap: 7px; margin-bottom: 22px; }
@@ -315,13 +316,13 @@
             <p>Розбираємо деталі предметної зйомки та образ бренду, який не потребує гучних акцентів.</p>
           </article>
           <article class="article-card" data-tags="trends aesthetics">
-            <div class="article-image portrait"><img src="media/1000008405.jpg" alt="Портрет у міському просторі" width="735" height="919" loading="lazy" decoding="async"></div>
+            <div class="article-image portrait"><img src="media/1000008398.jpg" alt="Портрет у темному образі на тлі міста" width="736" height="1204" loading="lazy" decoding="async"></div>
             <div class="article-meta"><span>Тренди · 6 хв</span><span>03</span></div>
             <h3>Міський портрет як moodboard</h3>
             <p>Збираємо візуальні коди сучасної естетики: силует, світло, архітектура та впевненість.</p>
           </article>
           <article class="article-card" data-tags="aesthetics">
-            <div class="article-image portrait"><img src="media/1000008398.jpg" alt="Портрет у стриманому темному образі" width="736" height="1204" loading="lazy" decoding="async"></div>
+            <div class="article-image portrait"><img src="media/1000008399.jpg" alt="Портрет у стриманому темному образі" width="736" height="921" loading="lazy" decoding="async"></div>
             <div class="article-meta"><span>Естетика · 3 хв</span><span>04</span></div>
             <h3>М'яка сила монохрому</h3>
             <p>Чому стримана палітра та чисті лінії залишають простір для особистого стилю.</p>
@@ -330,13 +331,13 @@
             <div class="article-image portrait"><img src="media/1000008397.jpg" alt="Портрет у світлому костюмі біля автомобіля" width="736" height="1104" loading="lazy" decoding="async"></div>
             <div class="article-meta"><span>Тренди · 5 хв</span><span>05</span></div>
             <h3>Новий код quiet luxury</h3>
-            <p>Тактильні текстури, уважність до деталей та впевнена простота — у стилі й комунікації.</p>
+            <p>Текстури й деталі, що створюють стиль тихої розкоші.</p>
           </article>
           <article class="article-card" data-tags="ingredients">
             <div class="article-image portrait"><img src="media/1000008399.jpg" alt="Портрет у темному інтер'єрі" width="736" height="921" loading="lazy" decoding="async"></div>
             <div class="article-meta"><span>Розбір складу · 4 хв</span><span>06</span></div>
             <h3>Як читати склад без паніки</h3>
-            <p>Розбираємо, як орієнтуватися в INCI та відрізняти активні компоненти від маркетингових обіцянок.</p>
+            <p>Як читати INCI та розпізнавати активні компоненти.</p>
           </article>
         </div>
         <div class="editorial-break">
@@ -433,19 +434,27 @@
   <script>
     const menuToggle = document.querySelector(".menu-toggle");
     const navList = document.querySelector(".nav-list");
+    const setMenuOpen = (isOpen) => {
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute("aria-label", isOpen ? "Закрити меню" : "Відкрити меню");
+      navList.classList.toggle("is-open", isOpen);
+      document.body.classList.toggle("menu-open", isOpen);
+    };
     menuToggle.addEventListener("click", () => {
       const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
-      menuToggle.setAttribute("aria-expanded", String(!isOpen));
-      menuToggle.setAttribute("aria-label", isOpen ? "Відкрити меню" : "Закрити меню");
-      navList.classList.toggle("is-open", !isOpen);
-      document.body.classList.toggle("menu-open", !isOpen);
+      setMenuOpen(!isOpen);
     });
     navList.addEventListener("click", (event) => {
-      if (!event.target.closest("a")) return;
-      menuToggle.setAttribute("aria-expanded", "false");
-      menuToggle.setAttribute("aria-label", "Відкрити меню");
-      navList.classList.remove("is-open");
-      document.body.classList.remove("menu-open");
+      if (event.target === navList || event.target.closest("a")) setMenuOpen(false);
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
+        setMenuOpen(false);
+        menuToggle.focus();
+      }
+    });
+    window.matchMedia("(max-width: 900px)").addEventListener("change", (event) => {
+      if (!event.matches) setMenuOpen(false);
     });
     document.querySelector(".tag-row").addEventListener("click", (event) => {
       const button = event.target.closest("button[data-filter]");
