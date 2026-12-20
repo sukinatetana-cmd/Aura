@@ -10,12 +10,12 @@
   <meta property="og:locale" content="uk_UA">
   <meta property="og:title" content="Digital Asset Studio — beauty meets digital">
   <meta property="og:description" content="Б'юті-журнал та веброзробка для брендів, що цінують естетику.">
-  <link rel="canonical" href="https://sukinatetana-cmd.github.io/Aura/">
-  <meta property="og:url" content="https://sukinatetana-cmd.github.io/Aura/">
+  <link rel="canonical" href="https://digitalasset.cx.ua/">
+  <meta property="og:url" content="https://digitalasset.cx.ua/">
   <title>Digital Asset Studio — beauty meets digital</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
   <link rel="preload" href="media/1000008408.jpg" as="image" fetchpriority="high">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23141416'/%3E%3Ctext x='32' y='44' text-anchor='middle' fill='%23c9b38c' font-family='Georgia' font-size='38'%3EDA%3C/text%3E%3C/svg%3E">
   <style>
@@ -39,7 +39,7 @@
     }
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; scroll-padding-top: 86px; }
-    body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.58 var(--sans); -webkit-font-smoothing: antialiased; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 400 15px/1.58 var(--sans); -webkit-font-smoothing: antialiased; }
     body.menu-open { overflow: hidden; }
     img, video { display: block; max-width: 100%; }
     a { color: inherit; text-decoration: none; }
@@ -54,7 +54,7 @@
     p { margin-bottom: 0; }
     .container { width: min(var(--content), calc(100% - 88px)); margin-inline: auto; }
     .section { padding: 56px 0; }
-    .eyebrow { display: inline-flex; align-items: center; gap: 12px; color: var(--gold-dark); font-size: 10px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 12px; color: var(--gold-dark); font-size: 10px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; }
     .eyebrow::before { width: 30px; height: 1px; background: currentColor; content: ""; }
     .button { min-height: 54px; display: inline-flex; align-items: center; justify-content: center; gap: 18px; padding: 0 22px; border: 1px solid var(--gold); background: var(--gold); color: var(--charcoal); font-family: var(--sans); font-size: 10px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; cursor: pointer; transition: background .25s ease, color .25s ease, border-color .25s ease, transform .25s ease; }
     .button:hover { transform: translateY(-2px); border-color: var(--white); background: var(--white); }
@@ -74,13 +74,13 @@
     .brand-name strong { font: 500 12px var(--serif); letter-spacing: .14em; }
     .brand-name small { margin-top: 4px; color: rgba(255,255,255,.62); font-size: 7px; letter-spacing: .18em; text-transform: uppercase; }
     .nav-list { display: flex; align-items: center; gap: clamp(16px, 2.7vw, 34px); margin: 0; padding: 0; list-style: none; }
-    .nav-list a { font-size: 9px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; transition: color .2s ease; }
+    .nav-list a { font-size: 9px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; transition: color .2s ease; }
     .nav-list a:hover, .nav-contact:hover { color: var(--gold); }
     .nav-contact { justify-self: end; border-bottom: 1px solid var(--gold); padding-bottom: 5px; font: 13px var(--serif); transition: color .2s ease; }
     .menu-toggle { display: none; }
 
     .hero { min-height: 760px; min-height: max(720px, 94svh); position: relative; display: grid; align-items: end; overflow: hidden; isolation: isolate; background: var(--charcoal); color: var(--white); }
-    .hero-video { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 56%; filter: blur(2px) brightness(.66); transform: scale(1.035); }
+    .hero-video { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 56%; filter: blur(2px) brightness(.82); transform: scale(1.035); }
     .hero::after { position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgba(13,13,14,.50) 0%, rgba(13,13,14,.48) 54%, rgba(13,13,14,.28) 100%), linear-gradient(0deg, rgba(13,13,14,.48), transparent 58%); content: ""; }
     .hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) 220px; align-items: end; gap: 36px; min-height: inherit; padding-top: 155px; padding-bottom: 56px; }
     .hero-copy { max-width: 860px; }
@@ -88,10 +88,10 @@
     .hero-lead { max-width: 550px; margin: 0 0 30px; color: rgba(255,255,255,.78); font-size: clamp(15px, 1.5vw, 18px); }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .hero-note { justify-self: end; width: 100%; margin-bottom: 5px; border-top: 1px solid rgba(255,255,255,.4); border-bottom: 1px solid rgba(255,255,255,.4); padding: 17px 0; color: rgba(255,255,255,.8); font: 18px/1.4 var(--serif); }
-    .hero-note small { display: block; margin-bottom: 5px; color: var(--gold); font: 700 8px var(--sans); letter-spacing: .17em; text-transform: uppercase; }
+    .hero-note small { display: block; margin-bottom: 5px; color: var(--gold); font: 500 8px var(--sans); letter-spacing: .17em; text-transform: uppercase; }
     .scroll-cue { position: absolute; right: 28px; bottom: 30px; color: var(--gold); font-size: 8px; letter-spacing: .17em; text-transform: uppercase; writing-mode: vertical-rl; }
 
-    .intro { background: var(--paper); padding-bottom: 28px; }
+    .intro { background: var(--paper); padding-bottom: 0; }
     .intro-grid { display: grid; grid-template-columns: .75fr 1.25fr; gap: clamp(40px, 7vw, 96px); align-items: start; }
     .intro-index { color: var(--gold-dark); font: 18px var(--serif); }
     .intro-copy h2 { max-width: 800px; }
@@ -111,11 +111,11 @@
     .article-image img { width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform .7s var(--ease); }
     .article-card:hover .article-image img { transform: scale(1.035); }
     .article-image.portrait img { object-position: center top; }
-    .article-meta { display: flex; justify-content: space-between; gap: 10px; margin: 17px 0 8px; color: var(--gold-dark); font-size: 8px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+    .article-meta { display: flex; justify-content: space-between; gap: 10px; margin: 17px 0 8px; color: var(--gold-dark); font-size: 8px; font-weight: 500; letter-spacing: .13em; text-transform: uppercase; }
     .article-card h3 { min-height: 2.16em; margin-bottom: 6px; font-size: clamp(1.45rem, 1.9vw, 1.75rem); }
     .article-card > p { min-height: 3.4em; max-width: 390px; color: var(--muted); font-size: 12px; line-height: 1.65; }
     .editorial-break { display: grid; grid-template-columns: 1fr 1fr; min-height: 320px; margin-top: 56px; background: var(--graphite); color: var(--white); }
-    .editorial-break img { width: 100%; height: 100%; min-height: 320px; object-fit: cover; object-position: center 28%; }
+    .editorial-break img { width: 100%; height: 100%; min-height: 320px; object-fit: cover; object-position: center 50%; }
     .editorial-copy { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: clamp(32px, 6vw, 82px); }
     .editorial-copy .eyebrow { color: var(--gold); }
     .editorial-copy h3 { max-width: 480px; margin: 15px 0; font-size: clamp(2.2rem, 4vw, 4rem); }
@@ -143,7 +143,7 @@
     .idea-card span { display: inline-block; margin-bottom: 24px; color: var(--gold-dark); font: 16px var(--serif); }
     .idea-card h3 { max-width: 330px; }
     .idea-card p { max-width: 340px; color: var(--muted); font-size: 12px; }
-    .idea-status { margin-top: 16px; color: var(--gold-dark); font-size: 8px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+    .idea-status { margin-top: 16px; color: var(--gold-dark); font-size: 8px; font-weight: 500; letter-spacing: .13em; text-transform: uppercase; }
 
     .contact { background: var(--charcoal); color: var(--white); }
     .contact-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(40px, 8vw, 110px); }
@@ -193,7 +193,7 @@
       html { scroll-padding-top: 70px; }
       .container { width: calc(100% - 36px); }
       .section { padding: 44px 0; }
-      .intro { padding-bottom: 24px; }
+      .intro { padding-bottom: 0; }
       .journal { padding-top: 24px; }
       h1 { margin: 18px 0; font-size: clamp(3.1rem, 15vw, 4.7rem); line-height: .9; }
       h2 { font-size: clamp(2.35rem, 10.5vw, 3.5rem); line-height: .94; }
@@ -328,7 +328,7 @@
             <p>Збираємо візуальні коди сучасної естетики: силует, світло, архітектура та впевненість.</p>
           </article>
           <article class="article-card" data-tags="aesthetics">
-            <div class="article-image portrait"><img src="media/1000008399.jpg" alt="Портрет у стриманому темному образі" width="736" height="921" loading="lazy" decoding="async"></div>
+            <div class="article-image portrait"><img src="media/blog-04-monochrome-portrait.jpeg" alt="Брюнетка в чорному жакеті та бежевих штанах на світлому дивані" width="736" height="996" loading="lazy" decoding="async"></div>
             <div class="article-meta"><span>Естетика · 3 хв</span><span>04</span></div>
             <h3>М'яка сила монохрому</h3>
             <p>Чому стримана палітра та чисті лінії залишають простір для особистого стилю.</p>
@@ -347,7 +347,7 @@
           </article>
         </div>
         <div class="editorial-break">
-          <img src="media/1000008397.jpg" alt="Редакційний портрет у теплому міському світлі" width="736" height="1104" loading="lazy" decoding="async">
+          <img src="media/laptop-digital-asset-studio.jpeg" alt="Ноутбук із написом Digital asset studio на екрані" width="852" height="1280" loading="lazy" decoding="async">
           <div class="editorial-copy">
             <span class="eyebrow">Beauty is a point of view</span>
             <h3>Естетика, що працює на відчуття.</h3>
@@ -433,7 +433,7 @@
     <div class="container footer-inner">
       <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">DA</span><span class="brand-name"><strong>DIGITAL ASSET</strong><small>Beauty meets digital</small></span></a>
       <p>Digital Asset Studio · 2026</p>
-      <a href="https://sukinatetana-cmd.github.io/Aura/">sukinatetana-cmd.github.io/Aura</a>
+      <a href="https://digitalasset.cx.ua/">digitalasset.cx.ua</a>
     </div>
   </footer>
 
