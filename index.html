@@ -162,6 +162,7 @@
     .article-card:nth-child(6) { grid-template-rows: auto auto auto 1fr; }
     .article-card[hidden] { display: none; }
     .article-image { position: relative; overflow: hidden; aspect-ratio: 4 / 4.7; background: var(--cream); }
+    .article-image picture { display: block; width: 100%; height: 100%; }
     .article-image img { width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform .7s var(--ease); }
     .article-card:nth-child(1) .article-image img,
     .article-card:nth-child(2) .article-image img { object-fit: cover; }
@@ -374,7 +375,7 @@
             <p>Як сталість та прості звички формують турботу про себе — без зайвих кроків та обіцянок.</p>
           </article>
           <article class="article-card" data-tags="visual">
-            <div class="article-image"><img src="media/1000008408.webp" srcset="media/1000008408-400.webp 400w, media/1000008408-600.webp 600w, media/1000008408.webp 721w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px" alt="Робочий простір та візуальна айдентика beauty-бренду" width="721" height="1280" loading="lazy" decoding="async"></div>
+            <div class="article-image"><picture><source type="image/avif" srcset="media/1000008408-400.avif 400w, media/1000008408-600.avif 600w, media/1000008408.avif 721w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px"><img src="media/1000008408.webp" srcset="media/1000008408-400.webp 400w, media/1000008408-600.webp 600w, media/1000008408.webp 721w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px" alt="Робочий простір та візуальна айдентика beauty-бренду" width="721" height="1280" loading="lazy" decoding="async"></picture></div>
             <div class="article-meta"><span>Візуальні добірки · 4 хв</span><span>02</span></div>
             <h3>Коли бренд звучить тихо</h3>
             <p>Розбираємо деталі предметної зйомки та образ бренду, який не потребує гучних акцентів.</p>
