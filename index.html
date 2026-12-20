@@ -26,9 +26,9 @@
       --paper: #f7f4ee;
       --cream: #eee8dc;
       --white: #fbfaf8;
-      --muted: #77736d;
+      --muted: #68645e;
       --gold: #cbb58f;
-      --gold-dark: #9e8965;
+      --gold-dark: #70604a;
       --line: rgba(23, 23, 25, .14);
       --line-dark: rgba(245, 242, 237, .17);
       --serif: "Playfair Display", "Times New Roman", serif;
@@ -79,8 +79,8 @@
     .menu-toggle { display: none; }
 
     .hero { min-height: 760px; min-height: max(720px, 94svh); position: relative; display: grid; align-items: end; overflow: hidden; isolation: isolate; background: var(--charcoal); color: var(--white); }
-    .hero-video { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 56%; filter: blur(2px) brightness(.82); transform: scale(1.035); }
-    .hero::after { position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgba(13,13,14,.50) 0%, rgba(13,13,14,.48) 54%, rgba(13,13,14,.28) 100%), linear-gradient(0deg, rgba(13,13,14,.48), transparent 58%); content: ""; }
+    .hero-video { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; aspect-ratio: 9 / 16; object-fit: cover; object-position: center 56%; filter: blur(2px) brightness(.82); transform: scale(1.035); }
+    .hero::after { position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgba(13,13,14,.72) 0%, rgba(13,13,14,.72) 54%, rgba(13,13,14,.72) 100%), linear-gradient(0deg, rgba(13,13,14,.48), transparent 58%); content: ""; }
     .hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) 220px; align-items: end; gap: 36px; min-height: inherit; padding-top: 155px; padding-bottom: 56px; }
     .hero-copy { max-width: 860px; }
     .hero .eyebrow { color: var(--gold); }
@@ -114,7 +114,7 @@
     .article-card h3 { min-height: 2.16em; margin-bottom: 6px; font-size: clamp(1.45rem, 1.9vw, 1.75rem); }
     .article-card > p { min-height: 3.4em; max-width: 390px; align-self: start; color: var(--muted); font-size: 12px; line-height: 1.65; }
     .editorial-break { display: grid; grid-template-columns: 1fr 1fr; min-height: 320px; margin-top: 56px; background: var(--graphite); color: var(--white); }
-    .editorial-break img { width: 100%; height: 100%; min-height: 320px; object-fit: cover; object-position: center 52%; }
+    .editorial-break img { width: 100%; height: 100%; min-height: 320px; aspect-ratio: 852 / 1280; object-fit: cover; object-position: center 52%; }
     .editorial-copy { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: clamp(32px, 6vw, 82px); }
     .editorial-copy .eyebrow { color: var(--gold); }
     .editorial-copy h3 { max-width: 480px; margin: 15px 0; font-size: clamp(2.2rem, 4vw, 4rem); }
@@ -157,7 +157,7 @@
     .form-card label { display: grid; gap: 6px; color: rgba(255,255,255,.68); font-size: 10px; }
     .form-card input, .form-card textarea { width: 100%; min-height: 46px; border: 1px solid rgba(255,255,255,.2); border-radius: 0; padding: 11px 12px; background: rgba(255,255,255,.03); color: var(--white); }
     .form-card textarea { min-height: 82px; resize: vertical; }
-    .form-card input::placeholder, .form-card textarea::placeholder { color: rgba(255,255,255,.37); }
+    .form-card input::placeholder, .form-card textarea::placeholder { color: rgba(255,255,255,.5); }
     .form-card .full { grid-column: 1 / -1; }
     .form-card .button { margin-top: 16px; }
     .form-status { min-height: 20px; margin-top: 11px; color: var(--gold); font-size: 11px; }
@@ -165,7 +165,7 @@
     .newsletter { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 14px; }
     .newsletter label { min-width: 0; }
     .newsletter .button { margin: 0; }
-    .form-hint { margin-top: 8px; color: rgba(255,255,255,.43); font-size: 9px; }
+    .form-hint { margin-top: 8px; color: rgba(255,255,255,.5); font-size: 9px; }
 
     .footer { background: var(--charcoal); color: var(--white); }
     .footer-inner { min-height: 84px; display: flex; align-items: center; justify-content: space-between; gap: 20px; border-top: 1px solid var(--line-dark); }
@@ -177,7 +177,7 @@
       .nav { grid-template-columns: 1fr auto auto; }
       .menu-toggle { position: relative; z-index: 2; width: 42px; height: 42px; display: grid; place-content: center; gap: 5px; border: 1px solid rgba(255,255,255,.3); background: transparent; cursor: pointer; }
       .menu-toggle span { width: 18px; height: 1px; display: block; background: var(--white); }
-      .nav-list { position: fixed; z-index: 1; inset: 0; display: none; align-content: start; gap: 0; overflow-y: auto; padding: 100px 24px 24px; background: rgba(13,13,14,.68); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+      .nav-list { position: fixed; z-index: 1; inset: 0; display: none; align-content: start; gap: 0; overflow-y: auto; padding: 100px 24px 24px; background: #111112; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
       .nav-list.is-open { display: grid; }
       .nav-list a { display: block; padding: 15px 18px; border-bottom: 1px solid var(--line-dark); }
       .nav-list li:last-child a { border-bottom: 0; }
@@ -205,7 +205,7 @@
       .hero { min-height: 760px; min-height: max(720px, 94svh); }
       .hero-inner { padding-top: 118px; padding-bottom: 44px; }
       .hero-video { object-position: 57% center; }
-      .hero::after { background: linear-gradient(90deg, rgba(13,13,14,.50), rgba(13,13,14,.38)), linear-gradient(0deg, rgba(13,13,14,.50), transparent 78%); }
+      .hero::after { background: linear-gradient(90deg, rgba(13,13,14,.72), rgba(13,13,14,.72)), linear-gradient(0deg, rgba(13,13,14,.50), transparent 78%); }
       .hero-lead { max-width: 420px; font-size: 15px; }
       .hero-actions { display: grid; grid-template-columns: 1fr; max-width: 330px; gap: 9px; }
       .hero-note { width: 235px; font-size: 16px; }
@@ -264,7 +264,7 @@
 
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <video class="hero-video" autoplay muted loop playsinline preload="none" aria-hidden="true">
+      <video class="hero-video" width="720" height="1280" poster="media/laptop-digital-asset-studio.webp" autoplay muted loop playsinline preload="none" aria-hidden="true">
         <source src="media/digital-asset-studio.mp4" type="video/mp4">
       </video>
       <div class="container hero-inner">
