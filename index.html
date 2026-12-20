@@ -126,7 +126,7 @@
     .brand-name small { margin-top: 4px; color: rgba(255,255,255,.75); font-size: 7px; letter-spacing: .18em; text-transform: uppercase; }
     .nav-list { display: flex; align-items: center; gap: clamp(16px, 2.7vw, 34px); margin: 0; padding: 0; list-style: none; }
     .nav-list a { font-size: 9px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; transition: color .2s ease; }
-    .nav-list a:hover, .nav-contact:hover { color: var(--gold); }
+    .nav-list a:hover, .nav-contact:hover { color: #e5d3b2; }
     .nav-contact { justify-self: end; border-bottom: 1px solid var(--gold); padding-bottom: 5px; font: 13px var(--serif); transition: color .2s ease; }
     .menu-toggle { display: none; }
 
@@ -135,13 +135,13 @@
     .hero::after { position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgba(13,13,14,.72) 0%, rgba(13,13,14,.72) 54%, rgba(13,13,14,.72) 100%), linear-gradient(0deg, rgba(13,13,14,.48), transparent 58%); content: ""; }
     .hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) 220px; align-items: end; gap: 36px; min-height: inherit; padding-top: 155px; padding-bottom: 56px; }
     .hero-copy { max-width: 860px; }
-    .hero .eyebrow { color: var(--gold); }
+    .hero .eyebrow, .hero-note small, .scroll-cue { color: #e5d3b2; }
     .hero-lead { position: relative; isolation: isolate; max-width: 550px; margin: 0 0 30px; color: rgba(255,255,255,.78); font-size: clamp(15px, 1.5vw, 18px); }
     .hero-lead::before { position: absolute; z-index: -1; inset: -.5em -.65em; background: linear-gradient(0deg, rgba(13,13,14,.56), rgba(13,13,14,.2) 68%, transparent); filter: blur(12px); content: ""; pointer-events: none; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .hero-note { justify-self: end; width: 100%; margin-bottom: 5px; border-top: 1px solid rgba(255,255,255,.4); border-bottom: 1px solid rgba(255,255,255,.4); padding: 17px 0; color: rgba(255,255,255,.8); font: 18px/1.4 var(--serif); }
-    .hero-note small { display: block; margin-bottom: 5px; color: var(--gold); font: 500 8px var(--sans); letter-spacing: .17em; text-transform: uppercase; }
-    .scroll-cue { position: absolute; right: 28px; bottom: 30px; color: var(--gold); font-size: 8px; letter-spacing: .17em; text-transform: uppercase; writing-mode: vertical-rl; }
+    .hero-note small { display: block; margin-bottom: 5px; font: 500 8px var(--sans); letter-spacing: .17em; text-transform: uppercase; }
+    .scroll-cue { position: absolute; right: 28px; bottom: 30px; font-size: 8px; letter-spacing: .17em; text-transform: uppercase; writing-mode: vertical-rl; }
 
     .intro { background: var(--paper); padding-bottom: 0; }
     .intro-grid { display: grid; grid-template-columns: .75fr 1.25fr; gap: clamp(40px, 7vw, 96px); align-items: start; }
@@ -405,7 +405,7 @@
           </article>
         </div>
         <div class="editorial-break">
-          <img src="media/laptop-digital-asset-studio.webp" srcset="media/laptop-digital-asset-studio-400.webp 400w, media/laptop-digital-asset-studio.webp 852w" sizes="(max-width: 600px) calc(100vw - 36px), (max-width: 900px) calc((100vw - 48px) / 2), (max-width: 1328px) calc((100vw - 88px) / 2), 620px" alt="Ноутбук із написом Digital asset studio на екрані" width="852" height="1280" loading="lazy" decoding="async">
+          <img src="media/laptop-digital-asset-studio.webp" srcset="media/laptop-digital-asset-studio-400.webp 400w, media/laptop-digital-asset-studio-620.webp 620w, media/laptop-digital-asset-studio.webp 852w" sizes="(max-width: 600px) calc(100vw - 36px), (max-width: 900px) calc((100vw - 48px) / 2), (max-width: 1328px) calc((100vw - 88px) / 2), 620px" alt="Ноутбук із написом Digital asset studio на екрані" width="852" height="1280" loading="lazy" decoding="async">
           <div class="editorial-copy">
             <span class="eyebrow">Beauty is a point of view</span>
             <h3>Естетика, що працює на відчуття.</h3>
@@ -456,27 +456,27 @@
           <h2 id="contact-title">Є ідея для beauty-бренду?</h2>
           <p>Розкажіть про проєкт — обговоримо формат, потрібні функції та наступний крок.</p>
           <div class="contact-links">
-            <a href="https://t.me/aura504" target="_blank" rel="noopener noreferrer">Telegram @aura504 ↗</a>
-            <a href="viber://chat?number=%2B380632805829">Viber +38 (063) 280 58 29 ↗</a>
+            <a href="https://t.me/aura504" target="_blank" rel="noopener noreferrer">Telegram @aura504 <span aria-hidden="true">↗</span></a>
+            <a href="viber://chat?number=%2B380632805829">Viber +38 (063) 280 58 29 <span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <div class="form-stack">
-          <form class="form-card" action="https://formspree.io/f/mqpbqynk" method="POST" data-async-form>
+          <form class="form-card" action="https://formspree.io/f/mqpbqynk" method="POST" data-async-form aria-labelledby="project-form-title">
             <input type="hidden" name="form_type" value="project_request">
-            <h3>Запит на розробку</h3>
+            <h3 id="project-form-title">Запит на розробку</h3>
             <div class="form-grid">
-              <label>Ваше ім'я<input name="name" autocomplete="name" placeholder="Як до вас звертатися" required></label>
-              <label>Email для зв'язку<input type="email" name="email" autocomplete="email" placeholder="name@example.com" required></label>
-              <label class="full">Коротко про проєкт<textarea name="message" placeholder="Сайт, онлайн-запис, каталог..." required></textarea></label>
+              <label for="project-name">Ваше ім'я<input id="project-name" name="name" autocomplete="name" placeholder="Як до вас звертатися" required></label>
+              <label for="project-email">Email для зв'язку<input id="project-email" type="email" name="email" autocomplete="email" placeholder="name@example.com" required></label>
+              <label class="full" for="project-message">Коротко про проєкт<textarea id="project-message" name="message" placeholder="Сайт, онлайн-запис, каталог..." required></textarea></label>
             </div>
             <button class="button" type="submit">Надіслати запит <span aria-hidden="true">↗</span></button>
             <p class="form-status" role="status" aria-live="polite"></p>
           </form>
-          <form class="form-card" id="newsletter" action="https://formspree.io/f/mqpbqynk" method="POST" data-async-form>
+          <form class="form-card" id="newsletter" action="https://formspree.io/f/mqpbqynk" method="POST" data-async-form aria-labelledby="newsletter-title">
             <input type="hidden" name="form_type" value="beauty_digest_subscription">
-            <h3>Beauty-дайджест</h3>
+            <h3 id="newsletter-title">Beauty-дайджест</h3>
             <div class="newsletter">
-              <label>Email для листів<input type="email" name="email" autocomplete="email" placeholder="name@example.com" required></label>
+              <label for="newsletter-email">Email для листів<input id="newsletter-email" type="email" name="email" autocomplete="email" placeholder="name@example.com" required></label>
               <button class="button" type="submit">Підписатися <span aria-hidden="true">↗</span></button>
             </div>
             <p class="form-hint">Естетика, догляд та digital — іноді, без зайвого.</p>
