@@ -13,11 +13,63 @@
   <link rel="canonical" href="https://digitalasset.cx.ua/">
   <meta property="og:url" content="https://digitalasset.cx.ua/">
   <title>Digital Asset Studio — beauty meets digital</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+  <link rel="preload" href="media/fonts/manrope-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="media/fonts/manrope-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="media/fonts/manrope-cyrillic-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="media/fonts/manrope-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="media/fonts/playfair-display-cyrillic-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="media/fonts/playfair-display-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="media/digital-asset-studio-poster.webp" as="image" fetchpriority="high">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23141416'/%3E%3Ctext x='32' y='44' text-anchor='middle' fill='%23c9b38c' font-family='Georgia' font-size='38'%3EDA%3C/text%3E%3C/svg%3E">
   <style>
+    @font-face {
+      font-family: "Manrope";
+      font-style: normal;
+      font-weight: 400;
+      font-display: optional;
+      src: url("media/fonts/manrope-latin-400-normal.woff2") format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191-2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: "Manrope";
+      font-style: normal;
+      font-weight: 400;
+      font-display: optional;
+      src: url("media/fonts/manrope-cyrillic-400-normal.woff2") format("woff2");
+      unicode-range: U+0400-045F, U+0490-0491, U+2116;
+    }
+    @font-face {
+      font-family: "Manrope";
+      font-style: normal;
+      font-weight: 500;
+      font-display: optional;
+      src: url("media/fonts/manrope-latin-500-normal.woff2") format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191-2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: "Manrope";
+      font-style: normal;
+      font-weight: 500;
+      font-display: optional;
+      src: url("media/fonts/manrope-cyrillic-500-normal.woff2") format("woff2");
+      unicode-range: U+0400-045F, U+0490-0491, U+2116;
+    }
+    @font-face {
+      font-family: "Playfair Display";
+      font-style: normal;
+      font-weight: 500;
+      font-display: optional;
+      src: url("media/fonts/playfair-display-latin-500-normal.woff2") format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191-2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: "Playfair Display";
+      font-style: normal;
+      font-weight: 500;
+      font-display: optional;
+      src: url("media/fonts/playfair-display-cyrillic-500-normal.woff2") format("woff2");
+      unicode-range: U+0400-045F, U+0490-0493, U+04AE-04B1, U+04BA-04BB, U+04E8-04E9, U+2116;
+    }
     :root {
       color-scheme: light;
       --ink: #171719;
@@ -37,7 +89,7 @@
       --ease: cubic-bezier(.22, 1, .36, 1);
     }
     *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 86px; }
+    html { scroll-behavior: smooth; scroll-padding-top: 86px; scrollbar-gutter: stable; }
     body { margin: 0; background: var(--paper); color: var(--ink); font: 400 15px/1.58 var(--sans); -webkit-font-smoothing: antialiased; }
     body.menu-open { overflow: hidden; }
     img, video { display: block; max-width: 100%; }
@@ -61,7 +113,7 @@
     .button-quiet:hover { border-color: var(--white); background: var(--white); color: var(--ink); }
     .text-link { display: inline-flex; align-items: center; gap: 12px; width: fit-content; border-bottom: 1px solid var(--gold-dark); padding-bottom: 6px; font-family: var(--sans); font-size: 10px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; transition: gap .25s ease; }
     .text-link:hover { gap: 19px; }
-    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold-dark); outline-offset: 4px; }
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
     .skip-link { position: fixed; z-index: 100; top: 10px; left: 10px; padding: 10px 14px; transform: translateY(-150%); background: var(--paper); }
     .skip-link:focus { transform: translateY(0); }
 
@@ -71,7 +123,7 @@
     .brand-mark { width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid var(--gold); border-radius: 50%; color: var(--gold); font: italic 19px/1 var(--serif); }
     .brand-name { display: grid; line-height: 1.15; }
     .brand-name strong { font: 500 12px var(--serif); letter-spacing: .14em; }
-    .brand-name small { margin-top: 4px; color: rgba(255,255,255,.62); font-size: 7px; letter-spacing: .18em; text-transform: uppercase; }
+    .brand-name small { margin-top: 4px; color: rgba(255,255,255,.75); font-size: 7px; letter-spacing: .18em; text-transform: uppercase; }
     .nav-list { display: flex; align-items: center; gap: clamp(16px, 2.7vw, 34px); margin: 0; padding: 0; list-style: none; }
     .nav-list a { font-size: 9px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; transition: color .2s ease; }
     .nav-list a:hover, .nav-contact:hover { color: var(--gold); }
@@ -101,7 +153,7 @@
     .section-heading h2 { max-width: 760px; margin-bottom: 0; }
     .section-heading > p { max-width: 280px; color: var(--muted); font-size: 13px; }
     .tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 0; list-style: none; }
-    .tag-row button { border: 1px solid var(--line); border-radius: 99px; padding: 7px 12px; background: transparent; color: #5f5b54; font-size: 9px; letter-spacing: .04em; cursor: pointer; transition: background .2s ease, color .2s ease, border-color .2s ease; }
+    .tag-row button { border: 1px solid var(--gold-dark); border-radius: 99px; padding: 7px 12px; background: transparent; color: #5f5b54; font-size: 9px; letter-spacing: .04em; cursor: pointer; transition: background .2s ease, color .2s ease, border-color .2s ease; }
     .tag-row button:hover, .tag-row button[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: var(--paper); }
     .journal-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px 22px; }
     .article-card { min-width: 0; display: grid; grid-template-rows: auto auto auto auto; align-content: start; }
@@ -159,7 +211,7 @@
     .form-card h3 { margin-bottom: 19px; font-size: 25px; }
     .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
     .form-card label { display: grid; gap: 6px; color: rgba(255,255,255,.68); font-size: 10px; }
-    .form-card input, .form-card textarea { width: 100%; min-height: 46px; border: 1px solid rgba(255,255,255,.2); border-radius: 0; padding: 11px 12px; background: rgba(255,255,255,.03); color: var(--white); }
+    .form-card input, .form-card textarea { width: 100%; min-height: 46px; border: 1px solid rgba(255,255,255,.42); border-radius: 0; padding: 11px 12px; background: rgba(255,255,255,.03); color: var(--white); }
     .form-card textarea { min-height: 82px; resize: vertical; }
     .form-card input::placeholder, .form-card textarea::placeholder { color: rgba(255,255,255,.5); }
     .form-card .full { grid-column: 1 / -1; }
@@ -261,15 +313,15 @@
         <li><a href="#ideas">Ідеї та інструменти</a></li>
         <li><a href="#contact">Контакт</a></li>
       </ul>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Відкрити меню"><span></span><span></span></button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Відкрити меню"><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
       <a class="nav-contact" href="#contact">Обговорити проєкт ↗</a>
     </nav>
   </header>
 
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <video class="hero-video" width="720" height="1280" autoplay muted loop playsinline preload="auto" aria-hidden="true">
-        <source src="media/digital-asset-studio.mp4" type="video/mp4">
+      <video class="hero-video" width="720" height="1280" poster="media/digital-asset-studio-poster.webp" muted loop playsinline preload="none" aria-hidden="true">
+        <source data-src="media/digital-asset-studio.mp4" type="video/mp4">
       </video>
       <div class="container hero-inner">
         <div class="hero-copy">
@@ -319,7 +371,7 @@
             <p>Як сталість та прості звички формують турботу про себе — без зайвих кроків та обіцянок.</p>
           </article>
           <article class="article-card" data-tags="visual">
-            <div class="article-image"><img src="media/1000008408.webp" alt="Робочий простір та візуальна айдентика beauty-бренду" width="721" height="1280" loading="lazy" decoding="async"></div>
+            <div class="article-image"><img src="media/1000008408.webp" srcset="media/1000008408-400.webp 400w, media/1000008408-600.webp 600w, media/1000008408.webp 721w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px" alt="Робочий простір та візуальна айдентика beauty-бренду" width="721" height="1280" loading="lazy" decoding="async"></div>
             <div class="article-meta"><span>Візуальні добірки · 4 хв</span><span>02</span></div>
             <h3>Коли бренд звучить тихо</h3>
             <p>Розбираємо деталі предметної зйомки та образ бренду, який не потребує гучних акцентів.</p>
@@ -337,7 +389,7 @@
             <p>Чому стримана палітра та чисті лінії залишають простір для особистого стилю.</p>
           </article>
           <article class="article-card" data-tags="trends">
-            <div class="article-image portrait"><img src="media/1000008397.webp" srcset="media/1000008397-400.webp 400w, media/1000008397.webp 736w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px" alt="Портрет у світлому костюмі біля автомобіля" width="736" height="1104" loading="lazy" decoding="async"></div>
+            <div class="article-image portrait"><img src="media/1000008397.webp" srcset="media/1000008397-400.webp 400w, media/1000008397-600.webp 600w, media/1000008397.webp 736w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px" alt="Портрет у світлому костюмі біля автомобіля" width="736" height="1104" loading="lazy" decoding="async"></div>
             <div class="article-meta"><span>Тренди · 5 хв</span><span>05</span></div>
             <h3>Новий код quiet luxury</h3>
             <p>Текстури й деталі — тиха розкіш.</p>
@@ -441,17 +493,43 @@
   </footer>
 
   <script>
+    const heroVideo = document.querySelector(".hero-video");
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (heroVideo && !prefersReducedMotion && !navigator.connection?.saveData) {
+      const startHeroVideo = () => {
+        const source = heroVideo.querySelector("source");
+        source.src = source.dataset.src;
+        heroVideo.load();
+        heroVideo.play().catch((error) => {
+          if (error.name !== "NotAllowedError" && error.name !== "AbortError") {
+            console.error("Could not autoplay hero video:", error);
+          }
+        });
+      };
+      window.addEventListener("load", () => {
+        if ("requestIdleCallback" in window) {
+          window.requestIdleCallback(startHeroVideo, { timeout: 2500 });
+        } else {
+          window.setTimeout(startHeroVideo, 1200);
+        }
+      }, { once: true });
+    }
     const menuToggle = document.querySelector(".menu-toggle");
     const navList = document.querySelector(".nav-list");
+    const mainContent = document.querySelector("main");
+    const footer = document.querySelector(".footer");
     const setMenuOpen = (isOpen) => {
       menuToggle.setAttribute("aria-expanded", String(isOpen));
       menuToggle.setAttribute("aria-label", isOpen ? "Закрити меню" : "Відкрити меню");
       navList.classList.toggle("is-open", isOpen);
       document.body.classList.toggle("menu-open", isOpen);
+      mainContent.inert = isOpen;
+      footer.inert = isOpen;
     };
     menuToggle.addEventListener("click", () => {
       const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
       setMenuOpen(!isOpen);
+      if (!isOpen) navList.querySelector("a").focus();
     });
     navList.addEventListener("click", (event) => {
       if (event.target === navList || event.target.closest("a")) setMenuOpen(false);
