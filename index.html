@@ -15,8 +15,8 @@
   <title>Digital Asset Studio — beauty meets digital</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="preload" href="media/1000008408.jpg" as="image" fetchpriority="high">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+  <link rel="preload" href="media/1000008408.webp" as="image" fetchpriority="high">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23141416'/%3E%3Ctext x='32' y='44' text-anchor='middle' fill='%23c9b38c' font-family='Georgia' font-size='38'%3EDA%3C/text%3E%3C/svg%3E">
   <style>
     :root {
@@ -113,9 +113,9 @@
     .article-image.portrait img { object-position: center top; }
     .article-meta { display: flex; justify-content: space-between; gap: 10px; margin: 17px 0 8px; color: var(--gold-dark); font-size: 8px; font-weight: 500; letter-spacing: .13em; text-transform: uppercase; }
     .article-card h3 { min-height: 2.16em; margin-bottom: 6px; font-size: clamp(1.45rem, 1.9vw, 1.75rem); }
-    .article-card > p { min-height: 3.4em; max-width: 390px; color: var(--muted); font-size: 12px; line-height: 1.65; }
+    .article-card > p { min-height: 3.4em; max-width: 390px; align-self: start; color: var(--muted); font-size: 12px; line-height: 1.65; }
     .editorial-break { display: grid; grid-template-columns: 1fr 1fr; min-height: 320px; margin-top: 56px; background: var(--graphite); color: var(--white); }
-    .editorial-break img { width: 100%; height: 100%; min-height: 320px; object-fit: cover; object-position: center 50%; }
+    .editorial-break img { width: 100%; height: 100%; min-height: 320px; object-fit: cover; object-position: center 52%; }
     .editorial-copy { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: clamp(32px, 6vw, 82px); }
     .editorial-copy .eyebrow { color: var(--gold); }
     .editorial-copy h3 { max-width: 480px; margin: 15px 0; font-size: clamp(2.2rem, 4vw, 4rem); }
@@ -178,7 +178,7 @@
       .nav { grid-template-columns: 1fr auto auto; }
       .menu-toggle { position: relative; z-index: 2; width: 42px; height: 42px; display: grid; place-content: center; gap: 5px; border: 1px solid rgba(255,255,255,.3); background: transparent; cursor: pointer; }
       .menu-toggle span { width: 18px; height: 1px; display: block; background: var(--white); }
-      .nav-list { position: fixed; z-index: 1; inset: 0; display: none; align-content: start; gap: 0; overflow-y: auto; padding: 100px 24px 24px; background: rgba(13,13,14,.94); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+      .nav-list { position: fixed; z-index: 1; inset: 0; display: none; align-content: start; gap: 0; overflow-y: auto; padding: 100px 24px 24px; background: rgba(13,13,14,.68); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
       .nav-list.is-open { display: grid; }
       .nav-list a { display: block; padding: 15px 18px; border-bottom: 1px solid var(--line-dark); }
       .nav-list li:last-child a { border-bottom: 0; }
@@ -265,7 +265,7 @@
 
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <video class="hero-video" autoplay muted loop playsinline preload="none" poster="media/1000008408.jpg" aria-hidden="true">
+      <video class="hero-video" autoplay muted loop playsinline preload="none" poster="media/1000008408.webp" aria-hidden="true">
         <source src="media/digital-asset-studio.mp4" type="video/mp4">
       </video>
       <div class="container hero-inner">
@@ -310,44 +310,44 @@
         </ul>
         <div class="journal-grid">
           <article class="article-card" data-tags="care aesthetics">
-            <div class="article-image"><img src="media/1000008409.jpg" alt="Темна мінімалістична композиція про фокус і дисципліну" width="721" height="1280" loading="lazy" decoding="async"></div>
+            <div class="article-image"><img src="media/1000008409.webp" srcset="media/1000008409-400.webp 400w, media/1000008409.webp 721w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px" alt="Темна мінімалістична композиція про фокус і дисципліну" width="721" height="1280" loading="lazy" decoding="async"></div>
             <div class="article-meta"><span>Догляд · Естетика · 5 хв</span><span>01</span></div>
             <h3>Ритуал починається з уваги</h3>
             <p>Як сталість і прості звички формують турботу про себе — без зайвих кроків і обіцянок.</p>
           </article>
           <article class="article-card" data-tags="visual">
-            <div class="article-image"><img src="media/1000008408.jpg" alt="Робочий простір і візуальна айдентика beauty-бренду" width="721" height="1280" loading="lazy" decoding="async"></div>
+            <div class="article-image"><img src="media/1000008408.webp" alt="Робочий простір і візуальна айдентика beauty-бренду" width="721" height="1280" loading="lazy" decoding="async"></div>
             <div class="article-meta"><span>Візуальні добірки · 4 хв</span><span>02</span></div>
             <h3>Коли бренд звучить тихо</h3>
             <p>Розбираємо деталі предметної зйомки та образ бренду, який не потребує гучних акцентів.</p>
           </article>
           <article class="article-card" data-tags="trends aesthetics">
-            <div class="article-image portrait"><img src="media/1000008398.jpg" alt="Портрет у темному образі на тлі міста" width="736" height="1204" loading="lazy" decoding="async"></div>
+            <div class="article-image portrait"><img src="media/1000008398.webp" srcset="media/1000008398-400.webp 400w, media/1000008398.webp 736w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px" alt="Портрет у темному образі на тлі міста" width="736" height="1204" loading="lazy" decoding="async"></div>
             <div class="article-meta"><span>Тренди · 6 хв</span><span>03</span></div>
             <h3>Міський портрет як moodboard</h3>
             <p>Збираємо візуальні коди сучасної естетики: силует, світло, архітектура та впевненість.</p>
           </article>
           <article class="article-card" data-tags="aesthetics">
-            <div class="article-image portrait"><img src="media/blog-04-monochrome-portrait.jpeg" alt="Брюнетка в чорному жакеті та бежевих штанах на світлому дивані" width="736" height="996" loading="lazy" decoding="async"></div>
+            <div class="article-image portrait"><img src="media/blog-04-monochrome-portrait.webp" srcset="media/blog-04-monochrome-portrait-400.webp 400w, media/blog-04-monochrome-portrait.webp 736w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px" alt="Брюнетка в чорному жакеті та бежевих штанах на світлому дивані" width="736" height="996" loading="lazy" decoding="async"></div>
             <div class="article-meta"><span>Естетика · 3 хв</span><span>04</span></div>
             <h3>М'яка сила монохрому</h3>
             <p>Чому стримана палітра та чисті лінії залишають простір для особистого стилю.</p>
           </article>
           <article class="article-card" data-tags="trends">
-            <div class="article-image portrait"><img src="media/1000008397.jpg" alt="Портрет у світлому костюмі біля автомобіля" width="736" height="1104" loading="lazy" decoding="async"></div>
+            <div class="article-image portrait"><img src="media/1000008397.webp" srcset="media/1000008397-400.webp 400w, media/1000008397.webp 736w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px" alt="Портрет у світлому костюмі біля автомобіля" width="736" height="1104" loading="lazy" decoding="async"></div>
             <div class="article-meta"><span>Тренди · 5 хв</span><span>05</span></div>
             <h3>Новий код quiet luxury</h3>
-            <p>Текстури й деталі, що створюють стиль тихої розкоші.</p>
+            <p>Текстури й деталі — тиха розкіш.</p>
           </article>
           <article class="article-card" data-tags="ingredients">
-            <div class="article-image portrait"><img src="media/1000008399.jpg" alt="Портрет у темному інтер'єрі" width="736" height="921" loading="lazy" decoding="async"></div>
+            <div class="article-image portrait"><img src="media/1000008399.webp" srcset="media/1000008399-400.webp 400w, media/1000008399.webp 736w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px" alt="Портрет у темному інтер'єрі" width="736" height="921" loading="lazy" decoding="async"></div>
             <div class="article-meta"><span>Розбір складу · 4 хв</span><span>06</span></div>
             <h3>Як читати склад без паніки</h3>
-            <p>Як читати INCI та розпізнавати активні компоненти.</p>
+            <p>INCI: активи без зайвих обіцянок.</p>
           </article>
         </div>
         <div class="editorial-break">
-          <img src="media/laptop-digital-asset-studio.jpeg" alt="Ноутбук із написом Digital asset studio на екрані" width="852" height="1280" loading="lazy" decoding="async">
+          <img src="media/laptop-digital-asset-studio.webp" srcset="media/laptop-digital-asset-studio-400.webp 400w, media/laptop-digital-asset-studio.webp 852w" sizes="(max-width: 600px) calc(100vw - 36px), (max-width: 900px) calc((100vw - 48px) / 2), (max-width: 1328px) calc((100vw - 88px) / 2), 620px" alt="Ноутбук із написом Digital asset studio на екрані" width="852" height="1280" loading="lazy" decoding="async">
           <div class="editorial-copy">
             <span class="eyebrow">Beauty is a point of view</span>
             <h3>Естетика, що працює на відчуття.</h3>
