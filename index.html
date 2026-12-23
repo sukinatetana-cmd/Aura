@@ -309,6 +309,17 @@
       .newsletter .button { justify-self: start; }
       .footer-inner { align-items: flex-start; flex-direction: column; justify-content: center; padding: 22px 0; }
     }
+    @media (max-width: 640px) {
+      .tag-row { gap: 5px; }
+      .tag-row button { padding: 6px 9px; }
+      .journal-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .article-card { min-width: 0; display: flex; flex-direction: column; height: 100%; }
+      .article-read-more { margin-top: auto; }
+      .article-card:nth-child(7),
+      .article-card:nth-child(8) { overflow-wrap: break-word; hyphens: auto; }
+      .article-card:nth-child(7) h3,
+      .article-card:nth-child(8) h3 { font-size: clamp(1.15rem, 4.4vw, 1.45rem); }
+    }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
     }
