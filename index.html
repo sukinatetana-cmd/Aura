@@ -162,6 +162,16 @@
     .article-card:nth-child(5),
     .article-card:nth-child(6) { grid-template-rows: auto auto auto 1fr; }
     .article-card[hidden] { display: none; }
+    .article-read-more { justify-self: start; margin-top: 12px; border: 0; border-bottom: 1px solid var(--gold-dark); padding: 0 0 5px; background: transparent; color: var(--ink); font: 500 10px/1.5 var(--sans); letter-spacing: .08em; text-transform: uppercase; cursor: pointer; }
+    .article-read-more:hover { color: var(--gold-dark); }
+    .article-dialog { width: min(680px, calc(100% - 32px)); max-height: min(80svh, 760px); margin: auto; overflow: auto; border: 1px solid var(--line); padding: 0; background: var(--paper); color: var(--ink); }
+    .article-dialog::backdrop { background: rgba(13,13,14,.72); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+    .article-dialog-inner { padding: clamp(24px, 5vw, 48px); }
+    .article-dialog-close { float: right; border: 1px solid var(--line); padding: 8px 12px; background: transparent; color: var(--ink); font: 500 10px var(--sans); cursor: pointer; }
+    .article-dialog-meta { margin: 4px 0 14px; color: var(--gold-dark); font: 500 10px/1.5 var(--sans); letter-spacing: .1em; text-transform: uppercase; }
+    .article-dialog h2 { clear: both; padding-top: 24px; font-size: clamp(2rem, 5vw, 3.2rem); }
+    .article-dialog-content { display: grid; gap: 16px; }
+    .article-dialog-content p { color: var(--muted); font: 400 14px/1.8 var(--sans); }
     .article-image { position: relative; overflow: hidden; aspect-ratio: 4 / 4.7; background: var(--cream); }
     .article-image picture { display: block; width: 100%; height: 100%; }
     .article-image img { width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform .7s var(--ease); }
@@ -367,6 +377,8 @@
           <li><button type="button" data-filter="trends" aria-pressed="false">Тренди</button></li>
           <li><button type="button" data-filter="ingredients" aria-pressed="false">Розбори складів</button></li>
           <li><button type="button" data-filter="visual" aria-pressed="false">Візуальні добірки</button></li>
+          <li><button type="button" data-filter="digital" aria-pressed="false">Цифрова естетика</button></li>
+          <li><button type="button" data-filter="strategy" aria-pressed="false">Стратегія &amp; Стиль</button></li>
         </ul>
         <div class="journal-grid">
           <article class="article-card" data-tags="care aesthetics">
@@ -374,36 +386,56 @@
             <div class="article-meta"><span>Догляд · Естетика · 5 хв</span><span>01</span></div>
             <h3>Ритуал починається з уваги</h3>
             <p>Як сталість та прості звички формують турботу про себе — без зайвих кроків та обіцянок.</p>
+            <button class="article-read-more" type="button" data-article-open="01" aria-haspopup="dialog">Читати статтю <span aria-hidden="true">↗</span></button>
           </article>
           <article class="article-card" data-tags="visual">
             <div class="article-image"><picture><source type="image/avif" srcset="media/1000008408-400.avif 400w, media/1000008408-600.avif 600w, media/1000008408.avif 721w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px"><img src="media/1000008408.webp" srcset="media/1000008408-400.webp 400w, media/1000008408-600.webp 600w, media/1000008408.webp 721w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px" alt="Робочий простір та візуальна айдентика beauty-бренду" width="721" height="1280" loading="lazy" decoding="async"></picture></div>
             <div class="article-meta"><span>Візуальні добірки · 4 хв</span><span>02</span></div>
             <h3>Коли бренд звучить тихо</h3>
             <p>Розбираємо деталі предметної зйомки та образ бренду, який не потребує гучних акцентів.</p>
+            <button class="article-read-more" type="button" data-article-open="02" aria-haspopup="dialog">Читати статтю <span aria-hidden="true">↗</span></button>
           </article>
           <article class="article-card" data-tags="trends aesthetics">
             <div class="article-image portrait"><img src="media/1000008398.webp" srcset="media/1000008398-400.webp 400w, media/1000008398.webp 736w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px" alt="Портрет у темному образі на тлі міста" width="736" height="1204" loading="lazy" decoding="async"></div>
-            <div class="article-meta"><span>Тренди · 6 хв</span><span>03</span></div>
-            <h3>Міський портрет як moodboard</h3>
-            <p>Збираємо візуальні коди сучасної естетики: силует, світло, архітектура та впевненість.</p>
+            <div class="article-meta"><span>Beauty × Technology · 4 хв</span><span>03</span></div>
+            <h3>Краса — це теж система</h3>
+            <p>Як послідовність у догляді й сервісі допомагає поєднати естетику з технологією.</p>
+            <button class="article-read-more" type="button" data-article-open="03" aria-haspopup="dialog">Читати статтю <span aria-hidden="true">↗</span></button>
           </article>
           <article class="article-card" data-tags="aesthetics">
             <div class="article-image portrait"><img src="media/blog-04-monochrome-portrait.webp" srcset="media/blog-04-monochrome-portrait-400.webp 400w, media/blog-04-monochrome-portrait.webp 736w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px" alt="Брюнетка в чорному жакеті та бежевих штанах на світлому дивані" width="736" height="996" loading="lazy" decoding="async"></div>
-            <div class="article-meta"><span>Естетика · 3 хв</span><span>04</span></div>
-            <h3>М'яка сила монохрому</h3>
-            <p>Чому стримана палітра та чисті лінії залишають простір для особистого стилю.</p>
+            <div class="article-meta"><span>Естетика · Стратегія · 5 хв</span><span>04</span></div>
+            <h3>Формула довіри у цифровому просторі</h3>
+            <p>Як швидкість, читабельність і чесна подача формують довіру до бренду ще на сайті.</p>
+            <button class="article-read-more" type="button" data-article-open="04" aria-haspopup="dialog">Читати статтю <span aria-hidden="true">↗</span></button>
           </article>
           <article class="article-card" data-tags="trends">
             <div class="article-image portrait"><img src="media/1000008397.webp" srcset="media/1000008397-400.webp 400w, media/1000008397-600.webp 600w, media/1000008397.webp 736w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px" alt="Портрет у світлому костюмі біля автомобіля" width="736" height="1104" loading="lazy" decoding="async"></div>
-            <div class="article-meta"><span>Тренди · 5 хв</span><span>05</span></div>
-            <h3>Новий код quiet luxury</h3>
-            <p>Текстури й деталі — тиха розкіш.</p>
+            <div class="article-meta"><span>Тренди · Бізнес · 4 хв</span><span>05</span></div>
+            <h3>Деталі, які формують ціну</h3>
+            <p>Як точна комунікація та зручний цифровий сервіс допомагають бренду виправдати свою ціну.</p>
+            <button class="article-read-more" type="button" data-article-open="05" aria-haspopup="dialog">Читати статтю <span aria-hidden="true">↗</span></button>
           </article>
           <article class="article-card" data-tags="ingredients">
             <div class="article-image portrait"><img src="media/1000008399.webp" srcset="media/1000008399-400.webp 400w, media/1000008399.webp 736w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px" alt="Портрет у темному інтер'єрі" width="736" height="921" loading="lazy" decoding="async"></div>
-            <div class="article-meta"><span>Розбір складу · 4 хв</span><span>06</span></div>
-            <h3>Як читати склад без паніки</h3>
-            <p>INCI: активи та назви простими словами.</p>
+            <div class="article-meta"><span>Естетика · Розробка · 5 хв</span><span>06</span></div>
+            <h3>Спадковість стилю: від журналу до інтерфейсу</h3>
+            <p>Як поєднати візуальну спадковість бренду з легкою та швидкою цифровою реалізацією.</p>
+            <button class="article-read-more" type="button" data-article-open="06" aria-haspopup="dialog">Читати статтю <span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="article-card" data-tags="digital">
+            <div class="article-image"><img src="images/article-07.webp" alt="Ноутбук на темному столі в інтер’єрі з теплими золотими акцентами" width="720" height="1280" loading="lazy" decoding="async"></div>
+            <div class="article-meta"><span>Цифрова естетика · 4 хв</span><span>07</span></div>
+            <h3>Тиша на екрані: чому преміальний сайт має відкриватися за секунду</h3>
+            <p>Як швидкість завантаження та чистий код створюють відчуття дорогого сервісу ще до того, як клієнт прочитає перший рядок.</p>
+            <button class="article-read-more" type="button" data-article-open="07" aria-haspopup="dialog">Читати статтю <span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="article-card" data-tags="strategy">
+            <div class="article-image"><img src="images/article-08.webp" alt="Теплий інтер’єр преміального бутика з каменем і золотистим освітленням" width="720" height="1280" loading="lazy" decoding="async"></div>
+            <div class="article-meta"><span>Стратегія &amp; Стиль · 4 хв</span><span>08</span></div>
+            <h3>Редакційний підхід у вебдизайні: як сайт перетворюється на бренд-актив</h3>
+            <p>Чому сучасним beauty-брендам і студіям важлива не кількість блоків, а ритм, контраст і цілісна візуальна історія.</p>
+            <button class="article-read-more" type="button" data-article-open="08" aria-haspopup="dialog">Читати статтю <span aria-hidden="true">↗</span></button>
           </article>
         </div>
         <div class="editorial-break">
@@ -417,6 +449,14 @@
         </div>
       </div>
     </section>
+    <dialog class="article-dialog" id="article-dialog" aria-labelledby="article-dialog-title">
+      <div class="article-dialog-inner">
+        <button class="article-dialog-close" type="button" data-article-close>Закрити <span aria-hidden="true">×</span></button>
+        <p class="article-dialog-meta" id="article-dialog-meta"></p>
+        <h2 id="article-dialog-title"></h2>
+        <div class="article-dialog-content" id="article-dialog-content"></div>
+      </div>
+    </dialog>
 
     <section class="services section" id="services" aria-labelledby="services-title">
       <div class="container">
@@ -497,6 +537,108 @@
     </div>
   </footer>
 
+  <script>
+    (() => {
+      const articles = {
+        "01": {
+          category: "Догляд · Естетика · 5 хв",
+          title: "Ритуал починається з уваги",
+          paragraphs: [
+            "Турбота про себе рідко працює через складні багатоступеневі схеми. Найчастіше результат дає повторюваність: кілька спокійних хвилин вранці та ввечері, де кожен засіб має зрозумілу роль, а не виконує роль «рятівника» від усього одразу.",
+            "Коли ритм стабільний, шкіра і самопочуття реагують прогнозованіше. Менше імпульсивних покупок, менше конфліктних формул і більше спостереження за тим, що справді підходить саме зараз — у конкретний сезон і стан.",
+            "У цифровому просторі цей самий принцип працює і для брендів. Клієнт довіряє не гучним обіцянкам, а акуратній системі, де все на своєму місці й не вимагає зайвого зусилля."
+          ]
+        },
+        "02": {
+          category: "Візуальні добірки · 4 хв",
+          title: "Коли бренд звучить тихо",
+          paragraphs: [
+            "Сильний візуальний образ не потребує агресивного контрасту чи перевантажених екранів. Світло, фактура, пропорції та паузи між елементами самі формують відчуття статусу ще до того, як людина дочитає заголовок.",
+            "У предметній зйомці та оформленні сайту «тиша» — це контроль над деталями: чистий фон, точна геометрія, відсутність випадкових акцентів і продуманий шлях погляду. Саме це робить кадр упізнаваним у стрічці та на мобільному екрані.",
+            "Для клінік, салонів і косметичних марок такий підхід знімає зайвий шум і залишає головне — характер бренду та впевненість у якості сервісу."
+          ]
+        },
+        "03": {
+          category: "Beauty × Technology · 4 хв",
+          title: "Краса — це теж система",
+          paragraphs: [
+            "Натхнення і смак можуть бути миттєвими, але стабільний результат завжди тримається на системі. У догляді це послідовність, сумісність компонентів і реалістичні очікування; у роботі клініки чи студії — зрозумілий шлях клієнта від першого дотику до запису.",
+            "Коли процеси не тримаються на випадковості, зникає хаос. Команда не витрачає зайву енергію на дрібні пояснення, а відвідувач одразу відчуває порядок — і в сервісі, і в тому, як виглядає бренд онлайн.",
+            "Для Digital Asset Studio технологічність і естетика не суперечать одна одній: чиста структура, швидке завантаження та точна логіка екранів працюють саме на те, щоб бренд сприймався цілісно."
+          ]
+        },
+        "04": {
+          category: "Естетика · Стратегія · 5 хв",
+          title: "Формула довіри у цифровому просторі",
+          paragraphs: [
+            "У сегменті краси та здоров’я люди обирають не просто послугу, а рівень безпеки й репутації. Якщо сайт відкривається повільно, «пливе» на екрані або ховає ключову інформацію за зайвими блоками, це підсвідомо зчитується як брак уваги до деталей.",
+            "Довіру будують дрібниці: чесні формулювання, читабельна типографіка, спокійні візуальні акценти та відсутність агресивного шуму. Коли користувачеві комфортно вже на перших секундах, рішення звернутися виникає природно.",
+            "Саме тому редакційний підхід у поєднанні з оптимізованим кодом дає помітно сильніший ефект, ніж черговий шаблон із купою декоративних віджетів."
+          ]
+        },
+        "05": {
+          category: "Тренди · Бізнес · 4 хв",
+          title: "Деталі, які формують ціну",
+          paragraphs: [
+            "Висока вартість у б’юті-сегменті виправдана лише тоді, коли клієнт відчуває її на кожному етапі: від першого повідомлення до фінального результату. Дрібні неточності у прайсі, плутанина в описі процедур або незручний запис миттєво знецінюють навіть найдорожчий інтер’єр.",
+            "У цифровій вітрині цінність зчитується через логіку й повагу: чіткі акценти, зрозуміла ієрархія, відсутність зайвих банерів і стабільна робота на екрані будь-якого розміру. Людина не має здогадуватися, куди натиснути, щоб поставити запитання чи забронювати візит.",
+            "Коли дизайн і технічна реалізація працюють синхронно, бренд легше захищає свій чек і залучає аудиторію, яка цінує якість, а не лише знижки."
+          ]
+        },
+        "06": {
+          category: "Естетика · Розробка · 5 хв",
+          title: "Спадковість стилю: від журналу до інтерфейсу",
+          paragraphs: [
+            "Гарний сайт не має виглядати як «технічна таблиця» окремо від візуального світу бренду. Найсильніше враження виникає тоді, коли цифрова сторінка продовжує ту саму мову, що й друковане видання, каталог або простір студії: типографіка, повітря між рядками, стриманий контраст.",
+            "Водночас глянцевість не повинна коштувати швидкості. Легка верстка, оптимізовані медіа та відсутність зайвих скриптів дозволяють поєднати редакційний настрій із миттєвим відгуком.",
+            "Саме так Digital Asset Studio бачить сучасні проєкти для клінік, салонів і косметичних марок: без компромісів між емоцією та продуктивністю."
+          ]
+        },
+        "07": {
+          category: "Цифрова естетика · 4 хв",
+          title: "Тиша на екрані: чому преміальний сайт має відкриватися за секунду",
+          paragraphs: [
+            "У преміальному сегменті перше враження формується не за секунди, а за мілісекунди. Коли потенційний клієнт переходить на сайт клініки, студії або бренду зі смартфона, повільне завантаження, стрибки макета чи важкі банери миттєво руйнують довіру.",
+            "Справжня цифрова естетика починається там, де технологія стає непомітною. Легка архітектура без зайвого коду, стиснуті зображення та чітка типографіка дозволяють сторінці відкриватися миттєво — створюючи те саме відчуття спокою, статусу й поваги до часу відвідувача.",
+            "Для бізнесу це не просто технічні бали у звітах. Швидкий сайт утримує увагу, підкреслює рівень бренду й перетворює звичайний перегляд на заявку."
+          ]
+        },
+        "08": {
+          category: "Стратегія & Стиль · 4 хв",
+          title: "Редакційний підхід у вебдизайні: як сайт перетворюється на бренд-актив",
+          paragraphs: [
+            "Більшість шаблонних сайтів виглядають однаково: перевантажені екрани, випадкові відтінки, десятки конкуруючих кнопок. У такому шумі губиться найголовніше — характер бренду та цінність його послуги.",
+            "Редакційний підхід працює за законами глянцевого журналу. Кожен кадр, заголовок і пауза між блоками мають свою роль. Замість того, щоб кричати знижками, простір спокійно веде погляд до суті: естетики, експертності та простого способу зв’язатися.",
+            "Саме такий баланс візуальної культури й технічної чистоти перетворює сайт із простої візитівки на довгостроковий актив, який працює на репутацію щодня."
+          ]
+        }
+      };
+      const dialog = document.getElementById("article-dialog");
+      const title = document.getElementById("article-dialog-title");
+      const meta = document.getElementById("article-dialog-meta");
+      const content = document.getElementById("article-dialog-content");
+
+      document.querySelectorAll("[data-article-open]").forEach((button) => {
+        button.addEventListener("click", () => {
+          const article = articles[button.dataset.articleOpen];
+          if (!article) return;
+          title.textContent = article.title;
+          meta.textContent = article.category;
+          content.replaceChildren(...article.paragraphs.map((text) => {
+            const paragraph = document.createElement("p");
+            paragraph.textContent = text;
+            return paragraph;
+          }));
+          dialog.showModal();
+        });
+      });
+
+      document.querySelector("[data-article-close]").addEventListener("click", () => dialog.close());
+      dialog.addEventListener("click", (event) => {
+        if (event.target === dialog) dialog.close();
+      });
+    })();
+  </script>
   <script>
     const heroVideo = document.querySelector(".hero-video");
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
