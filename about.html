@@ -105,10 +105,12 @@
     .about-cta p { max-width:620px; margin:16px auto 28px; color:var(--muted); }
     .about-cta .button,.about-cta .button:hover { border-color:var(--ink); background:var(--cream); color:var(--ink); }
 
-    .footer { background:var(--charcoal); color:var(--white); }
-    .footer-inner { min-height:84px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px 20px; border-top:1px solid var(--line-dark); }
-    .footer p,.footer a { color:rgba(255,255,255,.56); font-size:9px; }
-    .footer a:hover { color:var(--gold); }
+    .footer { background:var(--paper); color:var(--ink); }
+    .footer-inner { min-height:84px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px 20px; border-top:1px solid var(--line); }
+    .footer p,.footer a { color:var(--muted); font-size:9px; }
+    .footer .brand-name strong { color:var(--ink); }
+    .footer .brand-name small { color:var(--muted); }
+    .footer a:hover { color:var(--gold-dark); }
 
     @media (max-width:900px) {
       .container { width:min(var(--content),calc(100% - 48px)); }
@@ -217,9 +219,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <a class="brand" href="index.html#top"><span class="brand-name"><strong>DIGITAL ASSET</strong><small>Beauty meets digital</small></span></a>
-      <a href="index.html#top">Головна</a>
-      <a href="about.html" aria-current="page">Про нас</a>
+      <div class="brand"><span class="brand-name"><strong>DIGITAL ASSET</strong><small>Beauty meets digital</small></span></div>
       <p>Digital Asset Studio · 2026</p>
       <a href="https://digitalasset.cx.ua/">digitalasset.cx.ua</a>
     </div>
