@@ -106,7 +106,7 @@
     .about-cta .button,.about-cta .button:hover { border-color:var(--ink); background:var(--cream); color:var(--ink); }
 
     .footer { background:var(--charcoal); color:var(--white); }
-    .footer-inner { min-height:84px; display:flex; align-items:center; justify-content:space-between; gap:20px; border-top:1px solid var(--line-dark); }
+    .footer-inner { min-height:84px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px 20px; border-top:1px solid var(--line-dark); }
     .footer p,.footer a { color:rgba(255,255,255,.56); font-size:9px; }
     .footer a:hover { color:var(--gold); }
 
@@ -144,7 +144,7 @@
       .about-grid { gap:30px; }
       .about-copy p { font-size:15px; line-height:1.65; }
       .about-image { aspect-ratio:736/823; }
-      .footer-inner { align-items:flex-start; flex-direction:column; justify-content:center; padding:22px 0; }
+      .footer-inner { align-items:center; flex-direction:row; justify-content:space-between; padding:18px 0; }
     }
     @media (prefers-reduced-motion:reduce) {
       *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; transition-duration:.01ms!important; }
@@ -217,7 +217,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <a class="brand" href="index.html#top"><span class="brand-mark" aria-hidden="true"><svg viewBox="200 320 465 505" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M351 399 C342 374 349 342 369 333 C391 322 409 346 431 363 C442 371 452 380 465 387 C449 384 437 376 426 367"/><path d="M441 364 C508 362 560 388 591 420 C607 437 606 450 616 463 L650 537 C660 551 654 561 643 570 L629 583 C621 590 620 599 615 611 C606 635 582 643 560 638 C535 632 526 620 509 610 C495 602 478 597 461 594 C420 591 387 574 375 548 C366 529 365 507 369 486"/><path d="M486 363 L521 338 C538 326 548 343 546 382"/><path d="M351 397 C323 416 294 449 271 483 C252 512 231 548 210 566 C227 614 269 650 316 681 C367 716 403 749 421 770 L452 815 C470 783 480 750 473 718 C468 693 456 675 459 657 C462 635 469 617 481 612 C498 603 510 611 527 623 C544 635 557 650 576 651 C597 653 612 641 618 620"/><path d="M351 398 C350 426 352 445 370 468 M368 487 C347 518 347 548 358 579 C373 624 410 669 420 710 C425 730 423 751 421 770"/><path d="M270 483 C250 520 249 548 258 580 C268 617 287 650 316 681"/><path d="M377 445 C372 424 362 405 366 383 C369 363 376 350 386 353 C404 359 414 374 419 392 C423 403 430 410 438 414 C416 421 401 432 389 448"/><path d="M545 425 C562 441 558 455 548 463 C534 462 518 455 501 458 C481 460 469 470 472 482 C476 501 494 516 512 531 C522 539 529 544 527 554"/><path d="M514 460 C520 479 531 488 543 483 C549 481 553 475 553 468 M548 463 C559 470 566 482 572 494 C559 486 550 483 540 484"/><path d="M527 554 C519 572 528 592 543 603 C559 615 578 617 595 612 C609 608 621 599 622 588 C623 580 617 573 610 566 C605 560 600 552 602 544 C610 550 617 555 626 555 C635 555 644 548 652 550"/><path d="M622 588 C633 584 641 577 645 570 M616 614 C629 608 639 594 641 578"/><path d="M481 612 C457 627 446 665 438 709"/></svg></span><span class="brand-name"><strong>DIGITAL ASSET</strong><small>Beauty meets digital</small></span></a>
+      <a class="brand" href="index.html#top"><span class="brand-name"><strong>DIGITAL ASSET</strong><small>Beauty meets digital</small></span></a>
       <a href="index.html#top">Головна</a>
       <a href="about.html" aria-current="page">Про нас</a>
       <p>Digital Asset Studio · 2026</p>
