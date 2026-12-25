@@ -138,7 +138,6 @@
     .brand-name strong { font: 500 12px var(--serif); letter-spacing: .14em; }
     .brand-name small { margin-top: 4px; color: rgba(255,255,255,.75); font-size: 7px; letter-spacing: .18em; text-transform: uppercase; }
     .header .brand-name small { color: #f3e5ca; }
-    .header .brand-mark { color: #f3e5ca; }
     .nav-list { display: flex; align-items: center; gap: clamp(16px, 2.7vw, 34px); margin: 0; padding: 0; list-style: none; }
     .nav-list a { font-size: 9px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; transition: color .2s ease; }
     .nav-list a:hover, .nav-contact:hover { color: #e5d3b2; }
@@ -168,7 +167,7 @@
     .section-heading h2 { max-width: 760px; margin-bottom: 0; }
     .section-heading > p { max-width: 280px; color: var(--muted); font-size: 13px; }
     .tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 0; list-style: none; }
-    .tag-row button { border: 1px solid var(--gold-dark); border-radius: 99px; padding: 7px 12px; background: transparent; color: #5f5b54; font-size: 9px; letter-spacing: .04em; cursor: pointer; transition: background .2s ease, color .2s ease, border-color .2s ease; }
+    .tag-row button { border: 1px solid var(--gold-dark); border-radius: 99px; padding: 7px 12px; background: transparent; color: var(--muted); font-size: 9px; letter-spacing: .04em; cursor: pointer; transition: background .2s ease, color .2s ease, border-color .2s ease; }
     .tag-row button:hover, .tag-row button[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: var(--paper); }
     .journal-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px 22px; overflow: hidden; }
     .article-card { min-width: 0; display: grid; grid-template-rows: auto auto auto auto; align-content: start; }
@@ -255,7 +254,12 @@
     .form-hint { margin-top: 8px; color: rgba(255,255,255,.5); font-size: 9px; }
 
     .footer { background: var(--charcoal); color: var(--white); }
-    .footer-inner { min-height: 84px; display: flex; align-items: center; justify-content: space-between; gap: 20px; border-top: 1px solid var(--line-dark); }
+    .footer-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; grid-template-areas: "brand home about" "copyright . site"; align-items: center; column-gap: 18px; row-gap: 4px; border-top: 1px solid var(--line-dark); padding: 10px 0; }
+    .footer-inner > .brand { grid-area: brand; }
+    .footer-inner > a:nth-of-type(2) { grid-area: home; }
+    .footer-inner > a:nth-of-type(3) { grid-area: about; }
+    .footer-inner > p { grid-area: copyright; }
+    .footer-inner > a:last-child { grid-area: site; justify-self: end; }
     .footer p, .footer a { color: rgba(255,255,255,.56); font-size: 9px; }
     .footer a:hover { color: var(--gold); }
 
@@ -322,7 +326,7 @@
       .form-card .full { grid-column: auto; }
       .newsletter { grid-template-columns: 1fr; }
       .newsletter .button { justify-self: start; }
-      .footer-inner { align-items: flex-start; flex-direction: column; justify-content: center; padding: 22px 0; }
+      .footer-inner { column-gap: 10px; row-gap: 5px; padding: 10px 0; }
     }
     @media (max-width: 640px) {
       .tag-row { gap: 3px; }
