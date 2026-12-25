@@ -29,7 +29,7 @@
   <link rel="preload" href="media/fonts/manrope-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="media/fonts/playfair-display-cyrillic-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="media/fonts/playfair-display-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="media/about-studio.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="media/home-hero.webp" as="image" fetchpriority="high">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%22200 320 465 505%22 fill=%22none%22 stroke=%22%23cbb58f%22 stroke-width=%2214%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M351 399 C342 374 349 342 369 333 C391 322 409 346 431 363 C442 371 452 380 465 387 C449 384 437 376 426 367%22/%3E%3Cpath d=%22M441 364 C508 362 560 388 591 420 C607 437 606 450 616 463 L650 537 C660 551 654 561 643 570 L629 583 C621 590 620 599 615 611 C606 635 582 643 560 638 C535 632 526 620 509 610 C495 602 478 597 461 594 C420 591 387 574 375 548 C366 529 365 507 369 486%22/%3E%3Cpath d=%22M486 363 L521 338 C538 326 548 343 546 382%22/%3E%3Cpath d=%22M351 397 C323 416 294 449 271 483 C252 512 231 548 210 566 C227 614 269 650 316 681 C367 716 403 749 421 770 L452 815 C470 783 480 750 473 718 C468 693 456 675 459 657 C462 635 469 617 481 612 C498 603 510 611 527 623 C544 635 557 650 576 651 C597 653 612 641 618 620%22/%3E%3Cpath d=%22M351 398 C350 426 352 445 370 468 M368 487 C347 518 347 548 358 579 C373 624 410 669 420 710 C425 730 423 751 421 770%22/%3E%3Cpath d=%22M270 483 C250 520 249 548 258 580 C268 617 287 650 316 681%22/%3E%3Cpath d=%22M377 445 C372 424 362 405 366 383 C369 363 376 350 386 353 C404 359 414 374 419 392 C423 403 430 410 438 414 C416 421 401 432 389 448%22/%3E%3Cpath d=%22M545 425 C562 441 558 455 548 463 C534 462 518 455 501 458 C481 460 469 470 472 482 C476 501 494 516 512 531 C522 539 529 544 527 554%22/%3E%3Cpath d=%22M514 460 C520 479 531 488 543 483 C549 481 553 475 553 468 M548 463 C559 470 566 482 572 494 C559 486 550 483 540 484%22/%3E%3Cpath d=%22M527 554 C519 572 528 592 543 603 C559 615 578 617 595 612 C609 608 621 599 622 588 C623 580 617 573 610 566 C605 560 600 552 602 544 C610 550 617 555 626 555 C635 555 644 548 652 550%22/%3E%3Cpath d=%22M622 588 C633 584 641 577 645 570 M616 614 C629 608 639 594 641 578%22/%3E%3Cpath d=%22M481 612 C457 627 446 665 438 709%22/%3E%3C/svg%3E">
   <style>
     @font-face {
@@ -146,10 +146,12 @@
     .menu-toggle { display: none; }
 
     .hero { min-height: 760px; min-height: max(720px, 94svh); position: relative; display: grid; align-items: end; overflow: hidden; isolation: isolate; background: var(--paper); color: var(--white); }
+    .hero::after { position: absolute; z-index: -1; inset: 58% 0 0; background: linear-gradient(0deg, rgba(17,17,18,.72) 0%, rgba(17,17,18,.42) 28%, rgba(17,17,18,0) 100%); content: ""; pointer-events: none; }
     .hero-picture, .hero-image { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; }
-    .hero-image { object-fit: cover; object-position: center 20%; }
-    .hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) 220px; align-items: end; gap: 36px; min-height: inherit; padding-top: 155px; padding-bottom: 56px; }
+    .hero-image { object-fit: cover; object-position: center 30%; }
+    .hero-inner { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 580px) 220px; align-items: end; justify-content: space-between; gap: 36px; min-height: inherit; padding-top: 155px; padding-bottom: 56px; }
     .hero-copy { max-width: 860px; }
+    .hero h1 { max-width: 580px; font-size: clamp(3.8rem, 6.5vw, 6.2rem); }
     .hero-copy .eyebrow, .hero-copy h1, .hero-copy .hero-lead, .hero-note, .scroll-cue { text-shadow: 0 2px 14px rgba(23, 23, 25, .88), 0 0 3px rgba(23, 23, 25, .82); }
     .hero .eyebrow, .hero-note small, .scroll-cue { color: #fff; }
     .hero .eyebrow { color: #fff; }
@@ -293,11 +295,14 @@
       .nav-contact { display: none; }
       .nav-list { inset: 70px 0 0; padding: 8px 18px calc(28px + env(safe-area-inset-bottom)); }
       .hero { min-height: 760px; min-height: max(720px, 94svh); }
-      .hero-inner { padding-top: 118px; padding-bottom: 44px; }
-      .hero-image { object-position: 20% 20%; }
-      .hero-lead { max-width: 420px; font-size: 15px; }
+      .hero::after { inset: 48% 0 0; background: linear-gradient(0deg, rgba(17,17,18,.76) 0%, rgba(17,17,18,.48) 42%, rgba(17,17,18,0) 100%); }
+      .hero-inner { grid-template-columns: 1fr; align-content: end; align-items: end; padding-top: 118px; padding-bottom: 28px; }
+      .hero h1 { max-width: 370px; margin: 14px 0 12px; font-size: clamp(3.1rem, 14vw, 4.1rem); line-height: .91; }
+      .hero-image { object-position: 58% 24%; }
+      .hero-lead { max-width: 360px; margin-bottom: 16px; font-size: 14px; line-height: 1.48; }
       .hero-actions { display: grid; grid-template-columns: 1fr; max-width: 330px; gap: 9px; }
-      .hero-note { width: 235px; font-size: 16px; }
+      .hero-actions .button { min-height: 48px; }
+      .hero-note { width: 235px; margin-top: 12px; padding: 9px 0; font-size: 14px; }
       .intro-grid { grid-template-columns: 1fr; gap: 12px; }
       .intro-copy h2 { font-size: clamp(2.15rem, 9.5vw, 3.2rem); line-height: .96; margin-bottom: 12px; }
       .intro-copy p { font-size: 15px; line-height: 1.55; }
@@ -368,7 +373,10 @@
 
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <img class="hero-image" src="media/about-studio.webp" width="736" height="822" alt="" fetchpriority="high" decoding="async">
+      <picture class="hero-picture">
+        <source media="(max-width: 600px)" srcset="media/home-hero-400.webp" type="image/webp">
+        <img class="hero-image" src="media/home-hero.webp" width="736" height="822" alt="" fetchpriority="high" decoding="async">
+      </picture>
       <div class="container hero-inner">
         <div class="hero-copy">
           <span class="eyebrow">Естетика · digital · beauty</span>
