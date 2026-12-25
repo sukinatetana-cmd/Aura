@@ -317,7 +317,9 @@
       .article-dialog-header { padding: 24px 24px 0; }
       .article-dialog-body { padding: 0 24px 24px; }
       .journal-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .article-card h3 { overflow-wrap: break-word; hyphens: auto; }
+      .article-card { height: 100%; }
+      .article-card h3 { min-height: 1.1em; margin: 0 0 6px; overflow: visible; white-space: nowrap; font-size: clamp(.9rem, 4vw, 1.15rem); line-height: 1.1; letter-spacing: -.02em; }
+      .article-read-more { width: max-content; }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
@@ -411,28 +413,28 @@
           <article class="article-card" data-tags="trends aesthetics">
             <div class="article-image portrait"><img src="media/1000008398.webp" srcset="media/1000008398-400.webp 400w, media/1000008398.webp 736w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px" alt="Портрет у темному образі на тлі міста" width="736" height="1204" loading="lazy" decoding="async"></div>
             <div class="article-meta"><span>Beauty × Technology · 4 хв</span><span>03</span></div>
-            <h3>Краса як система</h3>
+            <h3>Система краси</h3>
             <p>Як послідовність у догляді й сервісі допомагає поєднати естетику з технологією.</p>
             <button class="article-read-more" type="button" data-article-open="03" aria-haspopup="dialog">Читати статтю <span aria-hidden="true">↗</span></button>
           </article>
           <article class="article-card" data-tags="aesthetics">
             <div class="article-image portrait"><img src="media/blog-04-monochrome-portrait.webp" srcset="media/blog-04-monochrome-portrait-400.webp 400w, media/blog-04-monochrome-portrait.webp 736w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px" alt="Брюнетка в чорному жакеті та бежевих штанах на світлому дивані" width="736" height="996" loading="lazy" decoding="async"></div>
             <div class="article-meta"><span>Естетика · Стратегія · 5 хв</span><span>04</span></div>
-            <h3>Цифрова довіра</h3>
+            <h3>Довіра онлайн</h3>
             <p>Як швидкість, читабельність і чесна подача формують довіру до бренду ще на сайті.</p>
             <button class="article-read-more" type="button" data-article-open="04" aria-haspopup="dialog">Читати статтю <span aria-hidden="true">↗</span></button>
           </article>
           <article class="article-card" data-tags="trends">
             <div class="article-image portrait"><img src="media/1000008397.webp" srcset="media/1000008397-400.webp 400w, media/1000008397-600.webp 600w, media/1000008397.webp 736w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px" alt="Портрет у світлому костюмі біля автомобіля" width="736" height="1104" loading="lazy" decoding="async"></div>
             <div class="article-meta"><span>Тренди · Бізнес · 4 хв</span><span>05</span></div>
-            <h3>Деталі ціни</h3>
+            <h3>Ціна деталей</h3>
             <p>Як точна комунікація та зручний цифровий сервіс допомагають бренду виправдати свою ціну.</p>
             <button class="article-read-more" type="button" data-article-open="05" aria-haspopup="dialog">Читати статтю <span aria-hidden="true">↗</span></button>
           </article>
           <article class="article-card" data-tags="ingredients">
             <div class="article-image portrait"><img src="media/1000008399.webp" srcset="media/1000008399-400.webp 400w, media/1000008399.webp 736w" sizes="(max-width: 600px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 70px) / 2), (max-width: 1328px) calc((100vw - 132px) / 3), 399px" alt="Портрет у темному інтер'єрі" width="736" height="921" loading="lazy" decoding="async"></div>
             <div class="article-meta"><span>Естетика · Розробка · 5 хв</span><span>06</span></div>
-            <h3>Стиль у інтерфейсі</h3>
+            <h3>Стиль у коді</h3>
             <p>Як поєднати візуальну спадковість бренду з легкою та швидкою цифровою реалізацією.</p>
             <button class="article-read-more" type="button" data-article-open="06" aria-haspopup="dialog">Читати статтю <span aria-hidden="true">↗</span></button>
           </article>
@@ -446,7 +448,7 @@
           <article class="article-card" data-tags="strategy">
             <div class="article-image"><img src="images/article-08.webp" alt="Теплий інтер’єр преміального бутика з каменем і золотистим освітленням" width="720" height="1280" loading="lazy" decoding="async"></div>
             <div class="article-meta"><span>Стратегія &amp; Стиль · 4 хв</span><span>08</span></div>
-            <h3>Сайт як бренд-актив</h3>
+            <h3>Бренд-актив</h3>
             <p>Чому сучасним beauty-брендам і студіям важлива не кількість блоків, а ритм, контраст і цілісна візуальна історія.</p>
             <button class="article-read-more" type="button" data-article-open="08" aria-haspopup="dialog">Читати статтю <span aria-hidden="true">↗</span></button>
           </article>
