@@ -145,21 +145,17 @@
     .nav-contact { justify-self: end; border-bottom: 1px solid var(--gold); padding-bottom: 5px; font: 13px var(--serif); transition: color .2s ease; }
     .menu-toggle { display: none; }
 
-    .hero { min-height: 760px; min-height: max(720px, 94svh); position: relative; display: grid; align-items: end; overflow: hidden; isolation: isolate; background: var(--paper); color: var(--white); }
-    .hero::after { position: absolute; z-index: -1; inset: 58% 0 0; background: linear-gradient(0deg, rgba(17,17,18,.72) 0%, rgba(17,17,18,.42) 28%, rgba(17,17,18,0) 100%); content: ""; pointer-events: none; }
-    .hero-picture, .hero-image { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; }
-    .hero-image { object-fit: cover; object-position: center 30%; }
-    .hero-inner { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 580px) 220px; align-items: end; justify-content: space-between; gap: 36px; min-height: inherit; padding-top: 155px; padding-bottom: 56px; }
+    .hero { position: relative; overflow: hidden; background: var(--charcoal); }
+    .hero-picture { display: block; width: min(100%, 720px); aspect-ratio: 9 / 16; margin-inline: auto; }
+    .hero-image { width: 100%; height: 100%; object-fit: contain; object-position: center; }
+    .hero-details { background: var(--paper); color: var(--ink); }
+    .hero-inner { display: grid; grid-template-columns: minmax(0, 580px) 220px; align-items: end; justify-content: space-between; gap: 36px; padding-top: 48px; padding-bottom: 52px; }
     .hero-copy { max-width: 860px; }
     .hero h1 { max-width: 580px; font-size: clamp(3.8rem, 6.5vw, 6.2rem); }
-    .hero-copy .eyebrow, .hero-copy h1, .hero-copy .hero-lead, .hero-note, .scroll-cue { text-shadow: 0 2px 14px rgba(23, 23, 25, .88), 0 0 3px rgba(23, 23, 25, .82); }
-    .hero .eyebrow, .hero-note small, .scroll-cue { color: #fff; }
-    .hero .eyebrow { color: #fff; }
-    .hero-lead { max-width: 550px; margin: 0 0 30px; color: #fff; font-size: clamp(15px, 1.5vw, 18px); }
+    .hero-lead { max-width: 550px; margin: 0 0 30px; color: var(--muted); font-size: clamp(15px, 1.5vw, 18px); }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-    .hero-note { justify-self: end; width: 100%; margin-bottom: 5px; border-top: 1px solid rgba(255,255,255,.4); border-bottom: 1px solid rgba(255,255,255,.4); padding: 17px 0; color: rgba(255,255,255,.8); font: 18px/1.4 var(--serif); }
+    .hero-note { justify-self: end; width: 100%; margin-bottom: 5px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 17px 0; color: var(--muted); font: 18px/1.4 var(--serif); }
     .hero-note small { display: block; margin-bottom: 5px; font: 500 8px var(--sans); letter-spacing: .17em; text-transform: uppercase; }
-    .scroll-cue { position: absolute; right: 28px; bottom: 30px; font-size: 8px; letter-spacing: .17em; text-transform: uppercase; writing-mode: vertical-rl; }
 
     .intro { background: var(--paper); padding-bottom: 0; }
     .intro-grid { display: grid; grid-template-columns: .75fr 1.25fr; gap: clamp(40px, 7vw, 96px); align-items: start; }
@@ -257,7 +253,7 @@
     .form-hint { margin-top: 8px; color: var(--muted); font-size: 9px; }
 
     .footer { background: var(--paper); color: var(--ink); }
-    .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 20px; border-top: 1px solid var(--line); padding: 14px 0; }
+    .footer-inner { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; border-top: 1px solid var(--line); padding: 24px 0; }
     .footer p, .footer a { color: var(--muted); font-size: 9px; }
     .footer .brand-name strong { color: var(--ink); }
     .footer .brand-name small { color: var(--muted); }
@@ -275,7 +271,6 @@
       .nav-list li:last-child a { border-bottom: 0; }
       .hero-inner { grid-template-columns: 1fr; }
       .hero-note { justify-self: start; width: min(290px, 100%); margin-top: 18px; }
-      .scroll-cue { display: none; }
       .section-heading { align-items: start; flex-direction: column; }
       .journal-grid { grid-template-columns: repeat(2, 1fr); }
       .contact-grid { grid-template-columns: 1fr; }
@@ -294,11 +289,8 @@
       .brand-name small { font-size: 6px; }
       .nav-contact { display: none; }
       .nav-list { inset: 70px 0 0; padding: 8px 18px calc(28px + env(safe-area-inset-bottom)); }
-      .hero { min-height: 760px; min-height: max(720px, 94svh); }
-      .hero::after { inset: 48% 0 0; background: linear-gradient(0deg, rgba(17,17,18,.76) 0%, rgba(17,17,18,.48) 42%, rgba(17,17,18,0) 100%); }
-      .hero-inner { grid-template-columns: 1fr; align-content: end; align-items: end; padding-top: 118px; padding-bottom: 28px; }
+      .hero-inner { grid-template-columns: 1fr; gap: 18px; padding-top: 34px; padding-bottom: 38px; }
       .hero h1 { max-width: 370px; margin: 14px 0 12px; font-size: clamp(3.1rem, 14vw, 4.1rem); line-height: .91; }
-      .hero-image { object-position: 58% 24%; }
       .hero-lead { max-width: 360px; margin-bottom: 16px; font-size: 14px; line-height: 1.48; }
       .hero-actions { display: grid; grid-template-columns: 1fr; max-width: 330px; gap: 9px; }
       .hero-actions .button { min-height: 48px; }
@@ -330,7 +322,7 @@
       .form-card .full { grid-column: auto; }
       .newsletter { grid-template-columns: 1fr; }
       .newsletter .button { justify-self: start; }
-      .footer-inner { gap: 8px 12px; padding: 12px 0; }
+      .footer-inner { gap: 14px; padding: 22px 0; }
     }
     @media (max-width: 640px) {
       .tag-row { gap: 3px; }
@@ -375,21 +367,22 @@
     <section class="hero" id="top" aria-labelledby="hero-title">
       <picture class="hero-picture">
         <source media="(max-width: 600px)" srcset="media/home-hero-400.webp" type="image/webp">
-        <img class="hero-image" src="media/home-hero.webp" width="736" height="779" alt="" fetchpriority="high" decoding="async">
+        <img class="hero-image" src="media/home-hero.webp" width="720" height="1280" alt="" fetchpriority="high" decoding="async">
       </picture>
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <span class="eyebrow">Естетика · digital · beauty</span>
-          <h1 id="hero-title">Digital asset <em>studio</em></h1>
-          <p class="hero-lead">Створюємо швидкі сайти для beauty-брендів та говоримо про красу, візуальну культуру та digital без зайвого шуму.</p>
-          <div class="hero-actions">
-            <a class="button" href="#services">Послуги розробника <span aria-hidden="true">↗</span></a>
-            <a class="button button-quiet" href="#journal">Beauty-журнал <span aria-hidden="true">↘</span></a>
-          </div>
+        <div class="hero-details">
+          <div class="container hero-inner">
+            <div class="hero-copy">
+              <span class="eyebrow">Естетика · digital · beauty</span>
+              <h1 id="hero-title">Digital asset <em>studio</em></h1>
+              <p class="hero-lead">Створюємо швидкі сайти для beauty-брендів та говоримо про красу, візуальну культуру та digital без зайвого шуму.</p>
+              <div class="hero-actions">
+                <a class="button" href="#services">Послуги розробника <span aria-hidden="true">↗</span></a>
+                <a class="button button-quiet" href="#journal">Beauty-журнал <span aria-hidden="true">↘</span></a>
+              </div>
+            </div>
+            <aside class="hero-note"><small>Independent point of view</small>Краса — це теж система.</aside>
         </div>
-        <aside class="hero-note"><small>Independent point of view</small>Краса — це теж система.</aside>
       </div>
-      <span class="scroll-cue" aria-hidden="true">Scroll to explore</span>
     </section>
 
     <section class="intro section" aria-labelledby="intro-title">
@@ -574,7 +567,6 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div class="brand"><span class="brand-name"><strong>DIGITAL ASSET</strong><small>Beauty meets digital</small></span></div>
       <p>Digital Asset Studio · 2026</p>
       <a href="https://digitalasset.cx.ua/">digitalasset.cx.ua</a>
     </div>

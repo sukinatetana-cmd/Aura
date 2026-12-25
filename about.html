@@ -106,7 +106,7 @@
     .about-cta .button,.about-cta .button:hover { border-color:var(--ink); background:var(--cream); color:var(--ink); }
 
     .footer { background:var(--paper); color:var(--ink); }
-    .footer-inner { min-height:84px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px 20px; border-top:1px solid var(--line); }
+    .footer-inner { display:flex; align-items:flex-start; flex-direction:column; gap:14px; border-top:1px solid var(--line); padding:24px 0; }
     .footer p,.footer a { color:var(--muted); font-size:9px; }
     .footer .brand-name strong { color:var(--ink); }
     .footer .brand-name small { color:var(--muted); }
@@ -146,7 +146,7 @@
       .about-grid { gap:30px; }
       .about-copy p { font-size:15px; line-height:1.65; }
       .about-image { aspect-ratio:736/823; }
-      .footer-inner { align-items:center; flex-direction:row; justify-content:space-between; padding:18px 0; }
+      .footer-inner { align-items:flex-start; flex-direction:column; gap:14px; padding:22px 0; }
     }
     @media (prefers-reduced-motion:reduce) {
       *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; transition-duration:.01ms!important; }
@@ -219,7 +219,6 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div class="brand"><span class="brand-name"><strong>DIGITAL ASSET</strong><small>Beauty meets digital</small></span></div>
       <p>Digital Asset Studio · 2026</p>
       <a href="https://digitalasset.cx.ua/">digitalasset.cx.ua</a>
     </div>
