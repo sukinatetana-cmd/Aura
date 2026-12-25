@@ -173,7 +173,10 @@
 
   <main id="main">
     <section class="about-hero" aria-labelledby="about-title">
-      <img class="about-hero-image" src="media/about-hero.webp" alt="" aria-hidden="true" width="736" height="736" fetchpriority="high" decoding="async">
+      <picture>
+        <source media="(max-width:600px)" srcset="media/about-hero-400.webp" type="image/webp">
+        <img class="about-hero-image" src="media/about-hero.webp" alt="" aria-hidden="true" width="720" height="1280" fetchpriority="high" decoding="async">
+      </picture>
       <div class="container about-hero-inner">
         <span class="eyebrow">01 / Про студію</span>
         <h1 id="about-title">Про нас</h1>
@@ -190,8 +193,8 @@
           <p>Красивий вигляд для нас важливий настільки, наскільки він працює. Ми об’єднуємо editorial-дизайн із чистою розробкою, адаптивною версткою, оптимізованими медіа та зрозумілим шляхом клієнта до заявки. Результат — сайт, який не просто приваблює погляд, а залучає клієнтів і підсилює репутацію бренду щодня.</p>
         </div>
         <picture class="about-image">
-          <source type="image/webp" srcset="media/about-studio-400.webp 400w, media/about-studio.webp 720w" sizes="(max-width:600px) calc(100vw - 36px), (max-width:900px) calc(100vw - 48px), 520px">
-          <img src="media/about-studio.webp" alt="Елегантний темний інтер’єр із парадними сходами та панорамними вікнами" width="720" height="1280" loading="lazy" decoding="async">
+          <source type="image/webp" srcset="media/about-studio-400.webp 400w, media/about-studio.webp 736w" sizes="(max-width:600px) calc(100vw - 36px), (max-width:900px) calc(100vw - 48px), 520px">
+          <img src="media/about-studio.webp" alt="Жінка в білому жакеті в елегантному інтер’єрі біля сходів" width="736" height="822" loading="lazy" decoding="async">
         </picture>
       </div>
     </section>
