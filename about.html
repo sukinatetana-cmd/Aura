@@ -14,11 +14,7 @@
   <meta property="og:description" content="Створення швидких сайтів і лендингів для бізнесу та б’юті-майстрів: редизайн, аудит і оптимізація PageSpeed до 100/100.">
   <meta property="og:url" content="https://digitalasset.cx.ua/about.html">
   <link rel="canonical" href="https://digitalasset.cx.ua/about.html">
-  <script>
-    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      document.documentElement.classList.add("intro-pending");
-    }
-  </script>
+  <script>document.documentElement.classList.add("intro-pending");</script>
   <link rel="preload" href="media/fonts/manrope-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="media/fonts/manrope-cyrillic-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="media/fonts/playfair-display-cyrillic-500-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -179,6 +175,7 @@
     @keyframes intro-progress { from { transform:translateX(-100%); } to { transform:translateX(320%); } }
     @media (prefers-reduced-motion:reduce) {
       *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; transition-duration:.01ms!important; }
+      .intro-line::after { animation-iteration-count:1; }
     }
   </style>
 </head>
@@ -260,10 +257,21 @@
 
   <script>
     if (document.documentElement.classList.contains("intro-pending")) {
-      window.setTimeout(() => {
-        document.documentElement.classList.add("intro-leaving");
-        window.setTimeout(() => document.documentElement.classList.remove("intro-pending", "intro-leaving"), 820);
-      }, 180);
+      let introIsLeaving = false;
+      const dismissIntro = () => {
+        if (introIsLeaving) return;
+        introIsLeaving = true;
+        window.setTimeout(() => {
+          document.documentElement.classList.add("intro-leaving");
+          window.setTimeout(() => document.documentElement.classList.remove("intro-pending", "intro-leaving"), 820);
+        }, 220);
+      };
+      if (document.readyState === "complete") {
+        dismissIntro();
+      } else {
+        window.addEventListener("load", dismissIntro, { once: true });
+        window.setTimeout(dismissIntro, 4000);
+      }
     }
 
     const menuToggle = document.querySelector(".menu-toggle");
