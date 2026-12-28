@@ -4,24 +4,62 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111114">
-  <meta name="description" content="KONTUR — веброзробка під ключ без важких шаблонів. Швидкі корпоративні сайти, сайти послуг і лендінги з чистим кодом та системною оптимізацією.">
+  <meta name="description" content="KONTUR створює швидкі сайти під ключ: корпоративні сайти, сайти послуг і лендінги з чистим кодом, доступністю та технічною SEO-оптимізацією.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://kontur-web.cx.ua/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="uk_UA">
   <meta property="og:site_name" content="KONTUR — цифрова інженерія">
   <meta property="og:title" content="KONTUR — швидкі сайти під ключ">
-  <meta property="og:description" content="Чистий код, продумана структура й швидкість як системний стандарт кожного сайту.">
+  <meta property="og:description" content="Корпоративні сайти, сайти послуг і лендінги з чистим кодом, доступністю та швидкістю як системним стандартом.">
+  <meta property="og:url" content="https://kontur-web.cx.ua/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="KONTUR — швидкі сайти під ключ">
+  <meta name="twitter:description" content="Корпоративні сайти, сайти послуг і лендінги з чистим кодом, доступністю та швидкістю як системним стандартом.">
   <title>KONTUR — розробка швидких сайтів під ключ</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" href="styles.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="styles.css"></noscript>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "KONTUR — цифрова інженерія",
-    "telephone": "+380632805829",
-    "email": "sukinatetana@gmail.com",
-    "areaServed": "UA",
-    "description": "Індивідуальна розробка сайтів із фокусом на швидкість, доступність і чисту технічну основу."
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://kontur-web.cx.ua/#website",
+        "url": "https://kontur-web.cx.ua/",
+        "name": "KONTUR — цифрова інженерія",
+        "inLanguage": "uk-UA",
+        "publisher": { "@id": "https://kontur-web.cx.ua/#organization" }
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://kontur-web.cx.ua/#organization",
+        "name": "KONTUR — цифрова інженерія",
+        "url": "https://kontur-web.cx.ua/",
+        "telephone": "+380632805829",
+        "email": "sukinatetana@gmail.com",
+        "areaServed": { "@type": "Country", "name": "Україна" },
+        "description": "Індивідуальна розробка сайтів із фокусом на швидкість, доступність і чисту технічну основу.",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+380632805829",
+          "email": "sukinatetana@gmail.com",
+          "contactType": "sales",
+          "availableLanguage": ["Ukrainian"]
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Послуги веброзробки",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Корпоративні сайти" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Сайти для сфери послуг" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Лендінги під рекламу" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Оптимізація швидкості" } }
+          ]
+        }
+      }
+    ]
   }
   </script>
 </head>
@@ -144,7 +182,7 @@
           <div class="case-topline"><span>CASE STUDY / 01</span><span>PREMIUM CLEANING</span></div>
           <div class="case-grid">
             <div class="case-media">
-              <video class="case-video" controls playsinline preload="metadata" poster="assets/aura-case-poster.svg" aria-label="Відеоогляд сайту AURA LUXURY CLEANING">
+              <video class="case-video" controls playsinline preload="none" poster="assets/aura-case-poster.svg" aria-label="Відеоогляд сайту AURA LUXURY CLEANING">
                 <source src="assets/aura-cleaning-overview.mp4" type="video/mp4">
                 Ваш браузер не підтримує відтворення відео. <a href="assets/aura-cleaning-overview.mp4">Завантажити відеоогляд</a>.
               </video>
