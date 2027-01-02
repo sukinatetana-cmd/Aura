@@ -71,7 +71,7 @@ button { font: inherit; color: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
 img, svg { display: block; max-width: 100%; }
 h1, h2, h3, p { margin-top: 0; }
-h1, h2, h3 { font-family: var(--serif); font-weight: 500; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 700; }
 .wrap { width: min(var(--max-width), calc(100% - var(--gutter) * 2)); margin-inline: auto; }
 .dark-section { color: var(--white); background: var(--black); }
 .section-light { color: var(--black); background: var(--white); }
@@ -251,7 +251,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .case-item { min-width: 0; display: flex; flex-direction: column; padding-bottom: 34px; }
 .case-image { width: 100%; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: #222; }
 .case-image img { width: 100%; height: 100%; object-fit: cover; }
-.case-image.case-aura img { object-position: center 73%; }
+.case-image.case-aura img { object-position: center 68%; }
 .case-image.case-studio img { object-position: center top; }
 .case-item h2 { margin: 20px 0 6px; font-size: clamp(31px, 4vw, 42px); }
 .case-meta { margin: 0 0 14px; color: #aaa; font-size: clamp(15px, 2vw, 20px); }
@@ -327,7 +327,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .footer-links a { font-size: 14px; }
   .footer-bottom { align-items: flex-start; flex-direction: column; justify-content: center; gap: 6px; padding-block: 14px; font-size: 11px; }
   .about-block { min-height: 0; padding-block: 44px; }
-  .about-block h1.page-title { margin-bottom: 26px; }
+  .about-block h1.page-title { margin-bottom: 26px; font-size: clamp(32px, 8vw, 42px); }
   .about-block p, .about-block li { font-size: 17px; }
   .about-block ul { gap: 8px; padding-left: 22px; }
   .about-gallery { padding-bottom: 52px; }
@@ -336,7 +336,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .about-gallery figcaption { font-size: 12px; }
   .case-list { gap: 38px; padding-block: 28px 48px; }
   .case-item { padding-bottom: 26px; }
+  .page-hero { padding-block: 32px 18px; }
+  .page-hero h1 { font-size: clamp(27px, 8vw, 34px); }
   .case-cta { padding-block: 46px 55px; }
+  .case-cta h2 { font-size: clamp(26px, 7vw, 32px); }
   .legal-page { padding-block: 42px 65px; }
   .legal-page p, .legal-page li { font-size: 16px; }
 }
